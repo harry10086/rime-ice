@@ -617,7 +617,7 @@ Abrs	abbr. 安全气囊式成员保护系统（Air Bag Restraint System）
 Abrupt	adj. 突然的
 Abruptly	adv. 突然
 Abruptness	n. 突然, 唐突
-Abs	n. 防抱死系统
+Abs	n. 腹肌
 Absa	n. (Absa)人名；(塞内)阿卜萨; 酰胺化牛血清白蛋白（amidated bovine serum albumin）
 Absalom	押沙龙(《 圣经 》中 人物, 大卫王之第三子, 后因背叛其父被杀)
 Abscess	n. 脓肿
@@ -1767,10 +1767,10 @@ Affront	n. 侮辱
 Affronted	a. 被冒犯的；被侮辱的
 Afft	abbr. affidavit 宣誓书, （经陈诉者宣誓在法律上可采作证据的）书面陈述
 Afge	abbr. 美国政府雇员联合会（American Federation of Government Employees）
-Afghan	n. 阿富汗人
+Afghan	n. 针织毯
 Afghani	[经] 啊富汗尼
 Afghanistan	n. 阿富汗
-Afghans	n. 阿富汗人
+Afghans	n. 针织毯
 Afgu	abbr. Aerial Free Gunnery Unit 航空自由射击单元
 Afh	[医][=air force hospital]空军医院
 Afi	[计] 自动故障隔离
@@ -2124,7 +2124,7 @@ Aided	v. 帮助
 Aider	[法] 助手, 帮手, 辅助人
 Aides	n. 助手
 Aiding	v. 帮助
-Aids	n. 艾滋病
+Aids	n. 辅助工具; n. 艾滋病
 Aie	abbr. 国际教育联盟（Alliance for International Education）；自适应图像增强器（Adaptive Image Enhancer）
 Aiea	abbr. Agencia Internacional de Energia Atómica (Spanish=International Atomic Energy Agency) （西班牙语）国际原子能代理社
 Aiee	[电] 美国电机工程学会
@@ -2958,10 +2958,10 @@ Amazement	n. 惊奇
 Amazes	v. 使惊讶
 Amazing	adj. 惊人
 Amazingly	adv. 惊人地
-Amazon	n. 亚马逊
+Amazon	n. 女战士
 Amazonia	n. 亚马孙古陆, 亚马孙流域
 Amazonian	adj. 亚马逊的
-Amazons	n. 亚马逊
+Amazons	n. 女战士
 Amb	高级内存缓冲器（Advanced Memory Buffer）
 Amba	n. 安巴（抽穗早型鸭茅品种）
 Ambassador	n. 大使
@@ -3486,7 +3486,7 @@ Anglophile	n. 亲英者
 Anglophone	n. 英语使用者
 Angola	n. 安哥拉
 Angolan	adj. 安哥拉的
-Angora	n. 安哥拉
+Angora	n. 安哥拉毛
 Angrier	adj. 更生气的
 Angrily	adv. 愤怒地
 Angry	adj. 生气的
@@ -3623,7 +3623,7 @@ Annulled	v. 废除
 Annulment	n. 废除
 Annulus	n. 环, 环形物, 体环; [化] 环形缝; 环隙
 Annum	[经] 一年
-Annunciation	n. 天使报喜
+Annunciation	n. 宣告
 Anny	n. 安妮（女子名）
 Ano	abbr. 无名的, 作者不详的（Anonymous的缩写）
 Anoa	n. [动]小野牛(产于印度尼西亚西里伯岛)
@@ -4461,7 +4461,7 @@ Arco	a. [音乐]以弓拉的
 Arcs	n. 弧
 Arcsine	n. 反正弦
 Arctangent	n. 反正切
-Arctic	n. 北极
+Arctic	adj. 北极的; adj. 严寒的
 Ard	[医] 急性呼吸道[疾]病
 Arda	n. (Arda)人名；(土)阿尔达
 Arden	n. 雅顿
@@ -5639,7 +5639,7 @@ Augments	v. 增加
 Augsburg	n. 奥格斯堡
 Augur	n. 占卜官, 预言者; v. 预示, 预言
 Augury	n. 预兆, 占卜
-August	n. 八月
+August	adj. 威严的
 Augusta	n. 奥古斯塔
 Augustan	a. (古罗马帝国皇帝)奥古斯都的, 奥古斯都时代的
 Auguste	n. 笨拙型马戏团小丑
@@ -6345,7 +6345,7 @@ Babbling	v. 唠叨
 Babby	芭比（女子名）
 Babcock	n. 巴布科克（美国发明家）；巴高克（美国公司名称）
 Babe	n. 宝贝
-Babel	n. 巴别塔
+Babel	n. 嘈杂声
 Babes	n. 宝贝
 Babesiosis	n. 巴贝西虫病
 Babi	n. 泛神教义；波斯神的信徒（等于Babism）
@@ -7015,7 +7015,7 @@ Barium	n. 钡
 Bark	n. 树皮
 Barked	v. 吠叫
 Barkeep	n. <美>酒吧间老板, 酒吧间招待
-Barker	n. 巴克
+Barker	n. 招揽员
 Barking	v. 吠叫
 Barkley	n. 巴克利
 Barks	n. 树皮
@@ -7538,7 +7538,7 @@ Beatriz	n. 比阿特丽斯
 Beats	v. 打败
 Beattie	n. (Beattie)人名；(英)贝蒂；(意)贝亚蒂耶
 Beatty	n. 比蒂
-Beau	n. 博
+Beau	n. 情郎
 Beauchamp	比彻姆
 Beaucoup	<法> adj.非常多的
 Beaufort	n. 博福特
@@ -7581,7 +7581,7 @@ Becc	abbr. Boeing Engineering & Construction Company 波音工程和建筑
 Bech	[人名] 贝克
 Bechamel	n. 贝夏梅尔调味白汁
 Becher	比彻(姓氏)
-Beck	n. 贝克
+Beck	n. 示意
 Beckenham	n. 贝肯汉姆 (英国国会选区)
 Becker	n. 贝克尔
 Becket	n. 贝克特
@@ -8043,7 +8043,7 @@ Beresford	n. (Beresford)人名；(英、西)贝雷斯福德
 Beret	n. 贝雷帽
 Berets	n. 贝雷帽
 Beretta	n. 贝雷塔
-Berg	n. 伯格
+Berg	n. 冰山
 Bergamo	贝加莫(意大利北部的一个城市)
 Bergamot	n. 王子梨, 香柠檬; [医] 佛手柑, 香柑, 薄荷(俗名)
 Bergen	n. 卑尔根
@@ -8301,7 +8301,7 @@ Bhur	(印度, 巴基斯坦的)小山, 小丘
 Bhut	n. (印度的)恶魔, 妖怪
 Bhutan	n. 不丹
 Bhutto	n. 布托
-Bi	n. 铋
+Bi	adj. 双性恋的
 Bia	n. 美国移民局
 Biafra	比夫拉[尼日利亚东南部一地区] , 比夫拉湾(几内亚湾一部分, 靠西非的赤道几内亚、喀麦隆和尼日利亚等国)
 Biafran	a. 比夫拉的, 比夫拉人的
@@ -8330,7 +8330,7 @@ Bibelot	n. <法>小摆设,小装饰品,微型书
 Bibi	n. 周笔畅
 Bibl	n. (Bibl)人名；(德)比布尔; abbr. 圣经的（biblical）；书目的（bibliographical）；参考书目（bibliography）
 Bible	n. 圣经
-Bibles	n. 圣经
+Bibles	n. 宝典
 Biblical	adj. 圣经的
 Biblically	跟圣经相关
 Bibliographer	n. 书志学家, 书目编制人
@@ -8481,7 +8481,7 @@ Billiards	n. 台球
 Billie	n. 比莉
 Billing	n. 计费
 Billingham	n. 白金汉（品牌名）；白金汉（英国一城镇）；比林汉姆（姓氏）
-Billings	n. 比林斯
+Billings	n. 营业额
 Billingsgate	n. 粗俗话, 下流话
 Billingsley	n. (Billingsley)人名；(英)比林斯利
 Billington	n. (Billington)人名；(英)比林顿
@@ -8495,7 +8495,7 @@ Billowing	adj. 翻腾的
 Billows	n. 巨浪, 如波涛滚滚而来之物( billow的名词复数 ); v. 在波涛中翻滚( billow的第三人称单数 ); 扬起, 鼓起
 Billowy	a. 巨浪似的, 汹涌的
 Bills	n. 账单
-Billy	n. 比利
+Billy	n. 警棍
 Biloxi	n. 比洛克西（美国密西西比州东南部城市）；比洛克西人（居住在密西西比河下游的一种印第安人）；比洛克西语（现已消亡）
 Bilston	[英]比尔斯顿搪瓷器
 Bilt	n. (Bilt)人名；(罗)比尔特
@@ -9186,7 +9186,7 @@ Bloody	adj. 血腥的
 Bloom	v. 开花
 Bloomberg	[人名] 布隆伯格
 Bloomed	v. 开花
-Bloomer	n. 布鲁默
+Bloomer	n. 大错
 Bloomers	n. 灯笼裤
 Bloomfield	n. 布卢姆菲尔德
 Blooming	adj. 盛开的
@@ -9400,7 +9400,7 @@ Bobbin	n. 线轴
 Bobbing	v. 上下浮动
 Bobble	v. 失误; v. 晃动
 Bobblehead	摇头娃娃
-Bobby	n. 鲍比
+Bobby	n. 警察
 Bobcat	n. 短尾猫
 Bobcats	n. 山猫
 Bobe	n. (Bobe)人名；(德、罗、塞、匈)博贝；(法)博布
@@ -10009,7 +10009,7 @@ Bowels	n. 肠
 Bowen	n. 鲍恩
 Bower	n. 凉亭
 Bowerbird	n. 园丁鸟(产于澳洲和新几内亚)
-Bowers	n. 鲍尔斯
+Bowers	n. 凉亭
 Bowery	n. 鲍厄里
 Bowes	n. (Bowes)人名；(英、西)鲍斯
 Bowhunter	[体]弓猎手
@@ -10029,7 +10029,7 @@ Bowlful	n. 一满碗
 Bowline	n. 单套结；帆脚索
 Bowling	n. 保龄球
 Bowls	n. 碗
-Bowman	n. 鲍曼
+Bowman	n. 弓箭手
 Bown	[人名] [英格兰人姓氏] 鲍恩 Boon的变体
 Bowness	n. (Bowness)人名；(英)鲍内斯
 Bowr	[医][=bilateran ovariam resection]双侧卵巢楔形切除术
@@ -10135,7 +10135,7 @@ Brackley	n. (Brackley)人名；(英)布拉克利
 Bracknell	n. 布拉克内尔（英国英格兰伯克郡东部城市名）
 Bract	n. 苞片, 苞; [医] 苞, 苞片
 Bracts	n. 苞片
-Brad	n. 布拉德
+Brad	n. 曲头钉
 Bradbury	n. 布拉德伯里
 Braddock	n. 布拉多克
 Bradenton	n. 布雷登顿
@@ -10741,7 +10741,7 @@ Brouhaha	n. 吵闹, 骚动
 Brow	n. 眉毛
 Browbeat	vt. 对...吹胡子瞪眼睛, 吓唬
 Browbeaten	browbeat的过去分词
-Brown	n. 布朗
+Brown	adj. 棕色的
 Browne	n. 布朗
 Browned	v. 变褐
 Brownfield	n. 棕地
@@ -11128,7 +11128,7 @@ Bullied	v. 欺负
 Bullies	n. 恶霸
 Bullion	n. 金条
 Bullish	adj. 看涨的
-Bullock	n. 布洛克
+Bullock	n. 阉牛
 Bullpen	n. 牛棚
 Bullring	n. 斗牛场
 Bullrush	n. [植]芦苇, 香蒲, 纸草
@@ -12339,13 +12339,13 @@ Cantilever	n. 悬臂
 Cantilevered	a. 带悬臂的；带支架的
 Cantina	n. 酒吧
 Canto	n. 篇章
-Canton	n. 广州
+Canton	n. 州; n. 行政区
 Cantona	[荷]坎托纳(半无光粘胶丝)
 Cantonal	a. 州的, 行政区的
 Cantonese	n. 粤语; n. 广东人
 Cantonment	n. 宿营地
 Cantons	n. 州; n. 县
-Cantor	n. 康托尔
+Cantor	n. 领唱者
 Canute	n. 卡纽特（10世纪时的丹麦王）
 Canvas	n. 帆布; n. 画布
 Canvasback	n. (产于北美的)帆布潜鸭(因其背羽呈帆布色而得名)
@@ -12406,7 +12406,7 @@ Capitals	n. 首都
 Capitan	n. 卡皮坦
 Capitated	a. 【植物学】头状的；头状花序的；【生物学】头状的；有圆头的; n. 【解剖学】头状骨, 腕部的大骨头
 Capitation	n. 人头税, 每人均摊费; [经] 按人计算(收费), 人头税
-Capitol	n. 国会大厦
+Capitol	n. 州议会大厦
 Capitulate	v. 投降
 Capitulated	v. 投降
 Capitulation	n. 投降
@@ -12641,7 +12641,7 @@ Carmelo	n. 卡梅洛
 Carmen	n. 卡门
 Carmichael	n. 卡迈克尔
 Carmina	n. (Carmina)人名；(意)卡尔米纳；(西、葡)卡米纳
-Carmine	n. 卡迈恩
+Carmine	n. 胭脂红
 Carn	堆石标记
 Carnaby	Street<英>卡纳比街(伦敦的一条街道,以时装出名), (年轻人的)时装
 Carnage	n. 大屠杀
@@ -12777,7 +12777,7 @@ Caruncle	n. 种阜, 肉冠, 肉阜; [医] 小阜, 肉阜
 Caruso	n. 卡鲁索
 Carve	v. 雕刻
 Carved	v. 雕刻
-Carver	n. 卡弗
+Carver	n. 雕刻师
 Carvery	烤肉餐馆
 Carving	n. 雕刻
 Carvings	n. 雕刻品
@@ -13007,7 +13007,7 @@ Cathexis	[医] 聚精会神
 Cathie	卡西（人名）
 Cathode	n. 阴极
 Cathodic	[计] 阴极的; [医] 阴极的, 负极的
-Catholic	adj. 天主教的
+Catholic	adj. 广泛的
 Catholicism	n. 天主教
 Catholicity	n. 普遍性, 宽容, 广泛性
 Catholics	n. 天主教徒
@@ -13123,7 +13123,7 @@ Cawley	n. (Cawley)人名；(英)考利
 Caws	n. Carbon-Arc Welding 碳弧焊( caw的名词复数 ); v. Carbon-Arc Welding 碳弧焊( caw的第三人称单数 )
 Caxton	卡克斯顿(姓氏, William, 1422?-1491, 英国第一位印刷家)
 Cay	n. 珊瑚礁
-Cayenne	n. 卡宴
+Cayenne	n. 辣椒粉
 Cayman	n. 开曼
 Cayo	[地名] [伯利兹、厄瓜多尔、菲律宾] 卡约
 Cays	(cay 的复数) n. 沙礁, 珊瑚礁, 沙洲
@@ -13732,7 +13732,7 @@ Chalmers	n. 查尔默斯
 Cham	n. 可汗
 Chamber	n. 房间
 Chambered	adj. 有内室的
-Chamberlain	n. 张伯伦
+Chamberlain	n. 管家
 Chambermaid	n. 女服务员
 Chambers	n. 房间
 Chambray	n. 钱布雷绸
@@ -13767,7 +13767,7 @@ Chancy	a. 不确定的, 偶然发生的
 Chandelier	n. 枝形吊灯
 Chandeliers	n. 枝形吊灯
 Chandigarh	n. 昌迪加尔
-Chandler	n. 钱德勒
+Chandler	n. 杂货商
 Chandon	n. (Chandon)人名；(法)尚东
 Chandos	n. (Chandos)人名；(法)尚多斯；(英)钱多斯
 Chandra	n. 钱德拉
@@ -14165,7 +14165,7 @@ Cheval	glass(装于直立架上可转动的)穿衣镜
 Chevalier	n. 骑士
 Cheviot	(英国)切维厄特绵羊
 Chevrolet	n. 雪佛兰
-Chevron	n. 雪佛龙
+Chevron	n. V形图案
 Chevy	n. 雪佛兰
 Chew	v. 咀嚼
 Chewable	a. chew的变形
@@ -14272,7 +14272,7 @@ Chilton	奇尔顿（地名）
 Chim	n. （中文）詹（姓氏）
 Chime	n. 钟声
 Chimed	v. 敲响; v. 插话
-Chimera	n. 嵌合体
+Chimera	n. 幻想; n. 嵌合体
 Chimeric	a. 妄想的, 荒诞不经的
 Chimerical	a. 空想的
 Chimes	n. 钟声
@@ -15121,7 +15121,7 @@ Clematis	n. 铁线莲
 Clemence	克莱曼斯
 Clemency	n. 宽大
 Clemens	n. 克莱门斯
-Clement	n. 克莱门特
+Clement	adj. 温和的
 Clemente	n. (Clemente)人名；(西、意、葡、罗、瑞典)克莱门特
 Clementina	n. 克莱门蒂娜（女子名）
 Clementine	n. 克莱门汀
@@ -15659,7 +15659,7 @@ Cockily	adv. 趾高气扬地, 自高自大地
 Cockiness	n. 骄傲自大
 Cocking	v. 竖起
 Cockle	n. 鸟蛤, 鸟蛤壳, 小舟, 田间杂草, 褶皱; vi. 弄皱, 折皱, 起皱; vt. 使皱
-Cockney	n. 伦敦佬
+Cockney	n. 伦敦方言
 Cockpit	n. 驾驶舱
 Cockroach	n. 蟑螂
 Cockroachdb	n. 蟑螂数据库
@@ -15957,7 +15957,7 @@ Collectivize	vt. 使集体化
 Collector	n. 收藏家
 Collectors	n. 收藏家
 Collects	v. 收集
-Colleen	n. 科琳
+Colleen	n. 少女
 College	n. 学院
 Colleges	n. 学院
 Collegial	a. 学校的, 大学的, 大学生的, 社团的
@@ -15975,7 +15975,7 @@ Colliders	n. 碰撞体
 Collides	v. 碰撞
 Colliding	v. 碰撞
 Collie	n. 牧羊犬
-Collier	n. 科利尔
+Collier	n. 煤矿工
 Collieries	n. 煤矿
 Colliers	n. 运煤船
 Colliery	n. 煤矿
@@ -16099,7 +16099,7 @@ Columba	n. 天鸽座; [建] 咖伦巴
 Columbarium	n. 骨灰安置所; [法] 骨灰安置所, 骨灰库
 Columbia	n. 哥伦比亚
 Columbian	a. 哥伦比亚的, 哥伦布的, 美国的
-Columbine	n. 哥伦拜恩
+Columbine	n. 耧斗菜
 Columbus	n. 哥伦布
 Column	n. 专栏; n. 列
 Columnar	a. 圆柱的, 圆筒形的, 分纵栏印刷或书写的; [医] 柱状的
@@ -16948,7 +16948,7 @@ Congregation	n. 会众
 Congregational	adj. 公理会的
 Congregationalist	n. 公理会教友; a. 公理会的
 Congregations	n. 集会; n. 会众
-Congress	n. 国会
+Congress	n. 代表大会; n. 国会
 Congresses	n. 国会
 Congressional	adj. 国会的
 Congressman	n. 国会议员
@@ -17068,6 +17068,8 @@ Conscription	n. 征兵
 Conscripts	n. 应征士兵
 Consecrate	vt. 把...供祭祀用, 奉献, 使神圣; a. 被献给神的, 神圣的
 Consecrated	adj. 神圣的
+Consecrates	n. 把…奉为神圣, 给…祝圣( consecrate的名词复数 ); 奉献; v. 把…奉为神圣, 给…祝圣( consecrate的第三人称单数 ); 奉献
+Consecrating	v. 把…奉为神圣, 给…祝圣( consecrate的现在分词 ); 奉献
 Consecration	n. 奉献
 Consecutive	adj. 连续的
 Consecutively	adv. 连续地
@@ -17158,7 +17160,7 @@ Conspire	v. 密谋
 Conspired	v. 共谋
 Conspiring	v. 共谋
 Const	n. 常量
-Constable	n. 康斯特布尔
+Constable	n. 警员
 Constables	n. 警察
 Constabulary	n. 警察部队
 Constance	n. 康斯坦丝
@@ -17984,7 +17986,7 @@ Cosworth	n. (Cosworth)人名；(英)科斯沃思
 Cosy	adj. 舒适的
 Cot	n. 小床
 Cota	n. (Cota)人名；(塞)措塔；(英、西、意、葡)科塔; abbr. 持证助理作业治疗师（certified occupational therapy assistant）
-Cote	n. 科特
+Cote	n. 禽舍
 Coterie	n. 同人, 圈内人, 小集团
 Coterminous	a. 相连的, 连接的
 Cotillion	n. 一种类似四对舞伴方块舞的交际舞, 一种不断更换舞伴的轻快交谊舞
@@ -19960,7 +19962,7 @@ Daks	裤子
 Dal	n. 数据访问层
 Dalai	n. 达赖
 Dalby	n. (Dalby)人名；(法、挪)达尔比；(英)多尔比; 多尔比
-Dale	n. 戴尔
+Dale	n. 山谷
 Dalek	n. & adj.(英国广播公司科学幻想电视节目中机器人)戴立克(的)
 Dales	n. 山谷
 Daley	n. 戴利
@@ -20260,7 +20262,7 @@ Dav	abbr. 美国残废退伍军人组织（Disabled American Veterans）
 Dava	abbr. Defense Audiovisual Agency 防御视音频设备机构
 Davao	n. 达沃
 Dave	n. 戴夫
-Davenport	n. 达文波特
+Davenport	n. 长沙发
 Daventry	n. (Daventry)人名；(英)达文特里
 Daver	n. (Daver)人名；(法、土)达韦尔
 Davey	n. 戴维(David 的昵称)(m.)
@@ -20584,7 +20586,7 @@ Debridement	n. 清创术; [医] 清创术
 Debrief	vt. 听取报告, 盘问
 Debriefing	n. 汇报
 Debris	n. 碎片
-Debs	n. 德布斯
+Debs	n. 初入社交界的少女
 Debt	n. 债务
 Debtor	n. 债务人
 Debtors	n. 债务人
@@ -21237,6 +21239,9 @@ Demander	n. 要求者
 Demanding	adj. 要求高的
 Demands	n. 要求
 Demarcate	vt. 定界, 分开, 区别
+Demarcated	v. 定…的界线, 区分( demarcate的过去式和过去分词 )
+Demarcates	v. 定…的界线, 区分( demarcate的第三人称单数 )
+Demarcating	v. 定…的界线, 区分( demarcate的现在分词 )
 Demarcation	n. 分界
 Demarche	n. 行动方针, 行动新方针
 Dematerialization	非物质化
@@ -22605,7 +22610,7 @@ Dipolar	a. 偶极的, 两极的; [医] 偶极的, 两极的
 Dipole	n. 偶极子
 Dipp	abbr. deep implant proton processing 深注入质子处理; Department of Industry Policy and Promotion 工业政策与促进局
 Dipped	v. 浸; v. 下降
-Dipper	n. 北斗星
+Dipper	n. 长柄勺
 Dipping	v. 浸
 Dippy	a. 脑筋不正常的, 昏头昏脑的
 Dips	n. 下降
@@ -22648,7 +22653,7 @@ Dirge	n. 挽歌, 哀乐
 Dirid	n. 目录ID
 Dirigible	a. 可驾驶的; n. 飞船
 Dirigiste	国家干预或统制经济的
-Dirk	n. 德克
+Dirk	n. 短剑
 Dirl	v. <苏格兰>(使)震颤,(使)抖动
 Dirlen	n. 目录长度
 Dirname	n. 目录名
@@ -25046,7 +25051,7 @@ Dyck	n. (Dyck)人名；(英、荷)戴克；(德、法)迪克
 Dye	n. 染料
 Dyed	adj. 染色的
 Dyeing	n. 染色
-Dyer	n. 戴尔
+Dyer	n. 染工
 Dyes	n. 染料
 Dyestuff	n. 染料; [化] 染料
 Dyet	[人名] 戴伊特
@@ -26471,7 +26476,7 @@ Emerita	a. (妇女)荣誉退职的,退休后保留头衔的; n. 荣誉退休�
 Emeritus	adj. 荣誉退休的
 Emerson	n. 爱默生
 Emersonian	n. 爱默生的拥护者或模仿者; a. 爱默生的；与爱默生有关的
-Emery	n. 埃默里
+Emery	n. 金刚砂
 Emes	(eme 的复数) [医][=encapsulated mediastinal effusion]纵隔周围积液
 Emet	[医][=emeticum]（拉）吐剂
 Emetic	n. 催吐剂; a. 引起呕吐的
@@ -26510,6 +26515,7 @@ Emissions	n. 排放
 Emissivity	n. (热)发射率; [化] 发射率; 热发射率; 比辐射率; 辐射系数; 热辐射系数
 Emit	v. 发出
 Emits	v. 发出
+Emittance	[电] 由能源所幅射的每单位面积功率
 Emitted	v. 发出; v. 排放
 Emitter	n. 发射器
 Emitters	n. 发射器
@@ -27808,7 +27814,7 @@ Esteemed	adj. 受尊敬的
 Estefan	n. (Estefan)人名；(西、阿拉伯)埃斯特凡
 Estella	n. 埃斯特拉（女子名, 等于Estelle）
 Estelle	n. 埃斯特尔
-Ester	n. 埃斯特
+Ester	n. 酯
 Esters	n. 酯
 Estes	n. 埃斯蒂斯
 Esth	abbr. esthetic 感觉的（esthetic）
@@ -28150,7 +28156,7 @@ Everard	n. 埃弗拉德(m.)
 Everest	n. 珠穆朗玛峰
 Everett	n. 埃弗雷特
 Everglade	n. 湿地；沼泽草地
-Everglades	n. 埃弗格莱兹
+Everglades	n. 沼泽地
 Evergreen	adj. 常绿的
 Everitt	n. (Everitt)人名；(英)埃弗里特
 Everlasting	adj. 永恒的
@@ -28179,8 +28185,10 @@ Evi	n. (Evi)人名；(罗、塞、法、挪)埃维; abbr. 极值指数（Extr
 Evian	n. 法国依云矿泉水；埃维昂（法国小镇）
 Evict	v. 驱逐
 Evicted	v. 驱逐; v. 赶出
+Evicting	v. （依法从房屋里或土地上）驱逐, 赶出( evict的现在分词 )
 Eviction	n. 驱逐
 Evictions	n. 驱逐
+Evicts	v. （依法从房屋里或土地上）驱逐, 赶出( evict的第三人称单数 )
 Evidence	n. 证据
 Evidenced	v. 证明
 Evidences	n. 证据
@@ -29470,7 +29478,7 @@ Farrell	n. 法雷尔
 Farrer	法雷尔（人名）
 Farrier	n. 蹄铁匠, 兽医
 Farrington	n. (Farrington)人名；(英、西)法林顿
-Farrow	n. 法罗
+Farrow	n. 一窝小猪
 Fars	[计]= File Analysis for Random access Storage,随机存取存储器的文件分析
 Farsi	n. 波斯语
 Farside	较远的, 那一边
@@ -29851,7 +29859,7 @@ Felicia	n. 费利西娅
 Felicitate	vt. 庆祝, 庆贺
 Felicitous	a. 巧妙的, 极为适当的, 善于措辞的, 可喜的
 Felicitously	adv. 恰当地, 适切地
-Felicity	n. 费利西蒂
+Felicity	n. 幸福
 Feline	adj. 猫的; adj. 猫科的
 Felipe	n. 费利佩
 Felix	n. 费利克斯
@@ -31502,7 +31510,7 @@ Forest	n. 森林
 Forestal	a. forest（森林）的变形
 Forestall	v. 预防; v. 阻止
 Forested	adj. 森林覆盖的
-Forester	n. 福雷斯特
+Forester	n. 林务员
 Foresters	n. 林务员
 Forestland	n. 林地
 Forestry	n. 林业
@@ -31973,7 +31981,7 @@ Freelens	n. Freelens
 Freeload	v. 吃白食, 不劳而获, [计]一种离线浏览主页的工具软件
 Freeloader	n. 不速之客, 揩油的人
 Freely	adv. 自由地
-Freeman	n. 弗里曼
+Freeman	n. 自由民
 Freemans	n. 自由民, 自由人(非奴隶、农奴)；享有民权的人；公民
 Freemantle	n. (Freemantle)人名；(英)弗里曼特尔
 Freemason	n. 互济会会员; [法] 互济会
@@ -32970,7 +32978,7 @@ Gano	abbr. Georgia Northern Railway Company <美国>佐治亚北方铁路�
 Gans	n. 甘斯（姓氏）
 Gant	n. 甘特图
 Gantlet	n. 长手套, 夹笞刑
-Gantry	n. 门架
+Gantry	n. 龙门架
 Ganymede	n. 伽倪墨得斯
 Ganz	n. (Ganz)人名；(法)冈；(英、意、罗)甘兹；(西、瑞典)甘斯；(德)甘茨; 新西兰煤气协会（Gas Association of New Zealand）
 Gao	n. 政府问责局
@@ -33028,7 +33036,7 @@ Garment	n. 服装
 Garments	n. 服装
 Garmin	[医] 肉叶芸香硷
 Garn	int. <英俚> 接着说下去! (用以表示怀疑)
-Garner	n. 加纳
+Garner	v. 获得; v. 收集
 Garnered	v. 获得
 Garnering	v. 收集
 Garnet	n. 石榴石
@@ -33759,7 +33767,7 @@ Gibber	vi. 急促而不清楚地说话, 傻乎乎地说话; [计] 混乱信�
 Gibbering	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的现在分词 )
 Gibberish	n. 胡言乱语
 Gibbet	n. 绞首台, 绞刑; vt. 枭首示众, 当众侮辱(或嘲弄), 处绞刑
-Gibbon	n. 吉本
+Gibbon	n. 长臂猿
 Gibbons	n. 长臂猿
 Gibbous	a. 凸圆的, 凸状的, 驼背的; [医] 驼背的
 Gibbs	n. 吉布斯
@@ -34385,7 +34393,7 @@ Goc	总指挥官
 Goch	[地名] [德国] 戈赫
 Gock	n. <俚>臭而脏的东西
 Goco	abbr. government-owned contractor-operated 政府所有但由承包人管理使用的
-God	n. 上帝
+God	n. 神; n. 上帝
 Goda	n. (Goda)人名；(西、塞、捷、阿拉伯)戈达
 Godard	n. 戈达尔
 Godchild	n. 教子, 教女
@@ -34418,7 +34426,7 @@ Godparent	n. 教父或教母
 Gods	n. 神
 Godsend	n. 天赐之物
 Godson	n. 教子
-Godspeed	n. 祝成功
+Godspeed	n. 一路顺风
 Godwin	n. 戈德温(m.)
 Godzilla	n. 哥斯拉
 Goe	海蚀洞
@@ -34561,7 +34569,7 @@ Goofiness	n. 愚笨
 Goofing	v. 犯错
 Goofy	adj. 愚蠢的
 Goog	蛋
-Google	n. 谷歌
+Google	v. 谷歌搜索
 Googled	v. 谷歌搜索
 Googles	n. 谷歌
 Googletest	n. Google测试
@@ -34605,7 +34613,7 @@ Gorgeously	adv. 华美地；辉煌地
 Gorgeousness	n. 豪华；华丽
 Gorges	n. 峡谷
 Gorget	n. 护喉甲胃, (妇女用)肩布, 项链; [医] 有槽导子
-Gorgon	n. 戈耳工
+Gorgon	n. 丑妇
 Gorgonzola	n. 戈尔根朱勒干酪
 Gori	哥里[苏联格鲁吉亚中部城市](斯大林故乡)
 Gorilla	n. 大猩猩
@@ -35177,7 +35185,7 @@ Grievous	adj. 严重的
 Grievously	adv. 严重地
 Grif	[医][=gonadotropin release-inhibitory factor]促性腺激素释放抑制因子
 Griff	[英方]深而狭的峡谷或沟壑
-Griffin	n. 格里芬
+Griffin	n. 狮鹫
 Griffith	n. 格里菲斯
 Griffiths	n. 格里菲思（姓氏）
 Griffon	n. <希神>狮身鹫首的怪兽
@@ -36369,7 +36377,7 @@ Hangs	v. 悬挂
 Hangzhou	n. 杭州
 Hanh	[地名] [蒙古] 汗赫
 Hani	n. 哈尼族（中国少数民族之一）
-Hank	n. 汉克
+Hank	n. 一束
 Hanker	vi. 渴望, 热切希望
 Hankering	n. 渴望
 Hankie	n. 手帕
@@ -37114,7 +37122,7 @@ Hectares	n. 公顷
 Hectic	adj. 繁忙的
 Hectically	adv. hectic的变形
 Hectolitre	n. <英>(容量单位)百升(略作hl.)
-Hector	n. 赫克托
+Hector	v. 威吓
 Hectoring	v. 吓唬, 欺凌( hector的现在分词 )
 Hed	abbr. 高能检波器（high-energy detector）；皮肤单位剂量
 Hedda	n. 海达（女子名）
@@ -37406,7 +37414,7 @@ Hercules	n. 赫拉克勒斯
 Herd	n. 兽群; n. 牧群
 Herdbook	n. 良种登记册
 Herded	v. 放牧; v. 驱赶
-Herder	n. 赫尔德
+Herder	n. 牧人
 Herders	n. 牧人
 Herding	v. 放牧
 Herds	n. 兽群
@@ -37453,7 +37461,7 @@ Hermes	n. 爱马仕
 Hermetic	adj. 密封的
 Hermetically	adv. 奥妙, 密封, 不透气, 不漏气, 与外界隔绝; [计] 密封的
 Hermit	n. 隐士
-Hermitage	n. 冬宫
+Hermitage	n. 隐居处
 Hern	n. 苍鹭；青鹭
 Hernandez	n. 埃尔南德斯
 Hernando	埃尔南（人名）; 赫尔南多（美国城市）
@@ -38460,7 +38468,7 @@ Hoosiers	n. 印第安纳人
 Hoot	n. 猫头鹰叫声
 Hootch	n. 私酒, 私运入的酒
 Hooter	n. 呼喊的人, 汽笛, 号笛, 警笛
-Hooters	n. 猫头鹰
+Hooters	n. 喇叭
 Hooting	v. 喊叫；鸣响；摄制（hoot的ing形式）
 Hooton	胡顿(姓氏)
 Hoover	n. 胡佛
@@ -39254,7 +39262,7 @@ Hybrids	n. 杂交种; n. 混合动力车
 Hyd	[医][=hydration]水合（作用）
 Hyde	n. 海德
 Hyderabad	n. 海得拉巴
-Hydra	n. 九头蛇
+Hydra	n. 水螅
 Hydrangea	n. 八仙花属植物; [化] 绣球花; 绣球花属
 Hydrant	n. 消防栓
 Hydrate	v. 补水; v. 水合
@@ -39844,7 +39852,7 @@ Icu	n. 重症监护室
 Icus	(ICU 的复数) [计] 工业控制器, 指令控制器, 综合控制器, 接口控制器, 中断控制器
 Icw	abbr. in compliance with 按照; 依从; in connection with 与…有关; 与…相连
 Icy	adj. 冰冷的
-Id	n. 身份证
+Id	n. 身份; n. 本我
 Ida	n. 艾达
 Idah	[地名] [尼日利亚] 伊达
 Idaho	n. 爱达荷
@@ -42035,7 +42043,7 @@ Integrator	n. 集成商
 Integrin	整联蛋白
 Integrity	n. 正直; n. 完整
 Integument	n. 覆盖物; [医] 体被, 皮, 珠被, 包膜
-Intel	n. 英特尔
+Intel	n. 情报
 Intellect	n. 智力; n. 才智
 Intellectual	adj. 智力的
 Intellectualism	n. 理智主义
@@ -43540,7 +43548,7 @@ Jasmine	n. 茉莉
 Jaso	abbr. Japanese Automobile Standard Organization 日本汽车标准组织
 Jason	n. 杰森
 Jasp	abbr. jasper 碧玉; jasperoid 碧玉
-Jasper	n. 贾斯珀
+Jasper	n. 碧玉
 Jass	abbr. Japan Architectural Standards Specifications 日本建筑标准规格; joint anti-satellite study 联合反卫星研究
 Jat	n. 贾特人(分布在南亚次大陆的旁遮普等地)
 Jate	abbr. Japan Approvals Institute for Telecommunications Equipment 日本电信设备认证学会
@@ -44093,7 +44101,7 @@ Joseph	n. 约瑟夫
 Josephine	n. 约瑟芬
 Josephs	n. (Josephs)人名；(英、德)约瑟夫斯
 Josephus	n. 约瑟夫斯
-Josh	n. 乔希
+Josh	v. 开玩笑
 Joshi	乔希（人名）
 Joshua	n. 约书亚
 Josiah	n. 约西亚
@@ -44676,6 +44684,7 @@ Kashmiri	n. 克什米尔语, 克什米尔人
 Kasi	[地名] [印度] 迦尸（瓦拉纳西的古称）
 Kasparov	n. (Kasparov)人名；(俄)卡斯帕罗夫
 Kasper	卡斯帕
+Kaspersky	n. 卡巴斯基
 Kassel	卡塞尔[德意志联邦共和国东部城市]
 Kast	abbr. kastilianisch (German=Castilian) （德语）卡斯提尔
 Kat	[计] 代码地址转换
@@ -45047,7 +45056,7 @@ Khakis	n. 卡其裤
 Khaled	n. 卡勒德（人名）
 Khalid	n. 哈立德
 Khalil	n. 卡里尔（阿富汗、巴基斯坦男子名）
-Khan	n. 汗
+Khan	n. 可汗
 Khans	n. 可汗
 Khao	n. (Khao)人名；(越)考；(老、柬)考; 山丘（泰语）
 Khar	abbr. Kharkov 哈尔科夫（苏联乌克兰东北部城市）
@@ -46039,7 +46048,7 @@ LVQ	学习矢量量化
 LWM	abbr. 低潮标志（Low Water Mark）
 LWT	abbr. 伦敦周末电视（London Weekend Television）
 LWV	abbr. （美）女选民联盟（League of Women Voters）
-La	n. 洛杉矶
+La	n. 啦
 Laa	abbr. 轻型高射炮（Light Antiaircraft）；轻型高射炮兵
 Laaf	n. 扁形面条
 Laager	n. 车阵; vt. 布车阵; vi. 宿营于车阵中
@@ -46524,7 +46533,7 @@ Laslett	n. (Laslett)人名；(英)拉斯利特
 Laso	abbr. Latin American Solidarity Organization 拉丁美洲团结组织; London and Scottish Marine Oil 伦敦和苏格兰的海石油; Los Angeles Society of Ophthalmology 洛杉矶眼科学协会; low altitude search option 低空搜索选择方案
 Lass	n. 少女
 Lassen	n. 拉森
-Lassie	n. 莱西
+Lassie	n. 小姑娘
 Lassitude	n. 疲倦, 疲乏, 无精神; [医] 倦怠
 Lasso	n. 套索
 Lassy	n. (Lassy)人名；(芬)拉叙
@@ -46837,7 +46846,7 @@ Lds	abbr. 长途业务（Local Distribution Service）
 Ldv	[医][=lactic dehydrogenase virus]乳酸脱氢酶病毒
 Ldw	abbr. left defense wing (lacrosse) 左侧防御（长曲棍球）; loss damage waiver 损毁免责险
 Le	n. 勒
-Lea	n. 莉亚
+Lea	n. 草地
 Leaa	[计]= Law Enforcement Assistance Administration,法律实施辅助管理
 Leach	v. 滤取
 Leachate	[机] 沥滤液
@@ -47344,7 +47353,7 @@ Leveraging	v. 利用
 Leverhulme	n. (Leverhulme)人名；(英)利弗休姆
 Levers	n. 杠杆
 Levi	n. 利瓦伊
-Leviathan	n. 利维坦
+Leviathan	n. 庞然大物
 Levied	v. 征收
 Levies	n. 征税
 Levin	n. 闪电
@@ -47589,7 +47598,7 @@ Liechtenstein	n. 列支敦士登
 Lied	v. 撒谎
 Lieder	民谣, 抒情曲
 Lief	adv. 欣喜, 宁愿; a. 乐意的, 亲爱的
-Liege	n. 列日
+Liege	n. 君主
 Lien	n. 留置权
 Liens	n. 留置权
 Lier	n. 玻璃退火窑；躺卧者
@@ -49432,7 +49441,7 @@ MVS	[计] MVS操作系统
 MVT	[计] 任务数可变的多道操作系统
 MWA	abbr. 美国现代林业人员协会（一种互助福利性组织, 成员包括林业工人、猎人等, Modern Woodmen of America）
 MWe	abbr. 兆瓦电力（megawatts of electricity）；载人工作室（manned working enclosure）；水当量米数
-Ma	n. 硕士
+Ma	n. 妈
 Ma'am	n. 夫人, 女王, 公主
 Maa	abbr. 美国数学学会（Mathematical Association of America）；任务区分析区（Mission Area Analysis）；甲基胂酸（methanearsonic acid）；（美）飞机制造商协会（Manufacturers of Aircraft Association）
 Maaa	abbr. Metropolitan Area Apparel Association 大都市的衣服协会
@@ -49600,7 +49609,7 @@ Madmen	n. 疯子
 Madness	n. 疯狂
 Madonna	n. 麦当娜
 Madra	n. (Madra)人名；(乌干)马德拉
-Madras	n. 马德拉斯
+Madras	n. 马德拉斯布
 Madrasa	马德拉沙（穆斯林高等教育机构）
 Madre	n. 母亲（西班牙语）
 Madrid	n. 马德里
@@ -49763,7 +49772,7 @@ Mailbag	n. 邮袋
 Mailbox	n. 邮箱
 Mailboxes	n. 邮箱
 Mailed	v. 邮寄
-Mailer	n. 梅勒
+Mailer	n. 邮寄者
 Mailfrom	n. 发件人
 Mailgun	n. Mailgun
 Mailhog	n. MailHog
@@ -50039,7 +50048,7 @@ Mand	n. 祈使语（指以产生某种特定效果为目的的话语）
 Mandala	n. 曼陀罗
 Mandalay	n. 曼德勒
 Mandamus	n. 命令书; vt. 发训令
-Mandarin	n. 普通话
+Mandarin	n. 官员; n. 橘子
 Mandate	n. 授权
 Mandated	v. 授权
 Mandates	n. 授权; n. 命令
@@ -50284,12 +50293,12 @@ Marcella	n. 马塞拉
 Marcello	n. (Marcello)人名；(葡)马尔塞洛
 Marcellus	马塞勒斯（男子名）
 Marcelo	n. 马塞洛
-March	n. 三月
+March	v. 行进; v. 游行
 Marchand	n. (Marchand)人名；(德、法)马尔尚；(英)马钱德；(西)马昌德
 Marched	v. 行进; v. 游行
 Marcher	n. 边界地区居民, 行进者, 游行者, 行军者
 Marchers	n. 游行者
-Marches	n. 马尔凯
+Marches	v. 行进
 Marchesa	<意> n.女侯爵, 侯爵夫人
 Marchese	<意> n.侯爵
 Marching	v. 行进
@@ -50413,7 +50422,7 @@ Marlborough	n. 马尔伯勒
 Marlene	n. 玛琳
 Marler	n. (Marler)人名；(英)马勒
 Marley	n. 马利
-Marlin	n. 马林
+Marlin	n. 枪鱼
 Marlins	n. 枪鱼
 Marlon	n. 马龙
 Marlow	n. (Marlow)人名；(英、德)马洛; 马洛
@@ -50571,7 +50580,7 @@ Masochist	n. 被虐待狂, 受虐待者; [医] 受虐狂者
 Masochistic	adj. 受虐的
 Masochistically	adv. masochistic的变形
 Mason	n. 石匠
-Masonic	adj. 共济会的
+Masonic	adj. 石匠的
 Masonry	n. 砖石结构
 Masons	n. 泥瓦匠
 Masque	n. 假面剧
@@ -50840,7 +50849,7 @@ Maxt	abbr. maximum tight (fit) 最紧密（配合）
 Maxton	马克斯顿（人名）
 Maxtor	n. 迈拓（公司名称）
 Maxwell	n. 麦克斯韦
-May	n. 五月
+May	v. 可能; v. 可以
 Maya	n. 玛雅
 Mayan	n. 玛雅
 Mayb	abbr. may be 可能，也许
@@ -50852,7 +50861,7 @@ Mayer	n. 迈耶
 Mayes	梅斯（人名）
 Mayfair	n. 梅费尔
 Mayfield	n. (Mayfield)人名；(英、西)梅菲尔德
-Mayflower	n. 五月花
+Mayflower	n. 山楂花
 Mayfly	n. 蜉蝣, 蜉蝣状钓饵
 Mayhem	n. 混乱
 Mayhew	n. (Mayhew)人名；(英)梅休
@@ -51206,7 +51215,7 @@ Mdyl	[化] 嘧啶氧磷
 Me	pron. 我
 Mea	abbr. 维修工程分析（Maintenance Engineering Analysis）；β-巯基乙胺（β-Mercaptoethylamine）；沿航线最低高度（Minimum Enroute Altitude）
 Meac	[医][=minimum effective analgesic concentration]最小有效镇痛浓度
-Mead	n. 米德
+Mead	n. 蜂蜜酒
 Meade	n. 米德
 Meadow	n. 草地
 Meadowland	n. 草地, 牧场, (割制干草用的)饲料种植地
@@ -51279,7 +51288,7 @@ Meb	abbr. military early bird 军队的早期导弹
 Mec	abbr. 货币经济理事会（Monetary and Economic Council）；最经济控制（most economic control）
 Meca	台面式晶体管
 Mecc	abbr. meccanica (Italian=mechanic) （意大利语）技工，机械工，机修工
-Mecca	n. 麦加
+Mecca	n. 圣地
 Meccano	(儿童)钢件结构玩具(商标名)
 Mech	[化] 机械师
 Mechanic	n. 技工
@@ -51725,7 +51734,7 @@ Meridia	[医]西布曲明
 Meridian	n. 子午线; n. 经络
 Meridional	a. 南部的, 南欧的, 子午线的; n. 南欧人
 Meringue	n. 蛋白酥皮
-Merino	n. 美利奴
+Merino	n. 美利奴羊
 Meristem	n. 分生组织; [医] 分生组织
 Merit	n. 优点
 Merited	v. 值得
@@ -52239,7 +52248,7 @@ Midget	n. 侏儒
 Midgets	n. 侏儒
 Midgley	n. (Midgley)人名；(英)米奇利
 Midi	n. MIDI
-Midland	n. 米德兰
+Midland	n. 内陆
 Midlands	n. 中部地区
 Midler	n. (Midler)人名；(英)米德勒
 Midlife	n. 中年
@@ -52406,7 +52415,7 @@ Millennials	n. 千禧一代
 Millennium	n. 千年
 Miller	n. 磨坊主
 Millers	n. 磨坊主
-Millet	n. 米勒
+Millet	n. 小米
 Millett	n. (Millett)人名；(英)米利特
 Milli	[计] 毫
 Millibar	n. 毫巴; [医] 毫巴(压力单位)
@@ -53320,7 +53329,7 @@ Molester	n. 性骚扰者
 Molesting	v. 骚扰
 Molesworth	n. (Molesworth)人名；(英)莫尔斯沃思
 Molina	n. 莫利纳
-Moll	n. 莫尔
+Moll	n. 女友
 Molla	n. (Molla)人名；(法、俄、意)莫拉；(西)莫利亚
 Molland	n. (Molland)人名；(法、挪)莫兰
 Mollie	n. 莫莉
@@ -53694,7 +53703,7 @@ Morningside	莫宁赛德（地名）
 Mornington	n. (Mornington)人名；(英)莫宁顿
 Moro	n. 摩洛
 Moroccan	adj. 摩洛哥的
-Morocco	n. 摩洛哥
+Morocco	n. 摩洛哥革
 Moron	n. 傻瓜
 Moronic	adj. 愚蠢的
 Morons	n. 蠢人
@@ -53724,7 +53733,7 @@ Morrison	n. 莫里森
 Morrissey	n. 莫里西（姓）
 Morristown	n. 莫里斯敦
 Morro	n. [地]小丘, 岬角
-Morrow	n. 莫罗
+Morrow	n. 明天
 Mors	[医] 死亡
 Morse	n. 莫尔斯
 Morsel	n. 一口
@@ -54514,7 +54523,7 @@ Mus	n. 鼠属
 MusD	[网络] 估计成本；主营业务收入；销售收入
 Musa	n. [电信]可变方向图的多元菱形天线( 亦作MUSA, Musa)
 Muscadine	n. 圆叶葡萄
-Muscat	n. 马斯喀特
+Muscat	n. 麝香葡萄
 Muscatel	n. 葡萄酒的一种, 麝香葡萄
 Muscle	n. 肌肉
 Muscled	adj. 肌肉发达的
@@ -54782,7 +54791,7 @@ Myxy	<口> n.多发性黏液瘤病
 Mz	abbr. 平均粒度（Mean Grain Size）；地中海区域（Mediterranean Zone）；中带（Middle Zone）；莫桑比克（Mozambique）
 Mza	abbr. monozygotic twins reared apart 单卵双胎分开抚养
 Mzee	<东非英语>n.老人
-N	n. 北
+N	n. N
 N't	adv. 不
 N-th	a. 第n个的；n倍的；最近的
 NAA	全国航空协会(美国); [化] 中子活化分析
@@ -55709,7 +55718,7 @@ Nem	[医] 能母(儿童食物的营养价值单位,相当于1克母乳的热量
 Nema	[医] 线虫
 Nematode	n. 线虫
 Nematodes	n. 线虫
-Nemesis	n. 复仇女神
+Nemesis	n. 克星; n. 报应
 Nemi	abbr. National Electronics Manufacturing Initiative <美国>全国电子设备制造联合体; National Elevator Manufacturing Industry 全国电梯制造商行会
 Nemo	n. 现场转播节目
 Nems	abbr. near-earth magnetospheric satellite 近地磁层的卫星
@@ -56168,7 +56177,7 @@ Nick	n. 刻痕; n. 缺口
 Nicked	v. 偷
 Nickel	n. 镍
 Nickelback	五分钱合唱团
-Nickelodeon	n. 尼克罗迪恩
+Nickelodeon	n. 五分钱影院
 Nickels	n. 五分镍币
 Nicker	vi. 嘶叫, 闷笑; n. 马嘶, 闷笑
 Nicki	尼基
@@ -56554,7 +56563,7 @@ Nodular	a. 小节的, 地核状的, 小结节的; [医] 小结的, 结的;
 Nodule	n. 小节, 小瘤, 小结节; [医] 结, 小结
 Nodules	n. 结节
 Noe	n. 诺厄
-Noel	n. 诺埃尔
+Noel	n. 圣诞颂歌
 Noelle	n. 诺埃尔
 Noempty	adj. 非空
 Noes	n. 不, 拒绝, 否决票(no的复数); 不( no的名词复数 ); 拒绝; 反对票; 投反对票者
@@ -57757,7 +57766,7 @@ Occasionally	adv. 偶尔
 Occasioned	v. 引起
 Occasions	n. 场合
 Occi	abbr. open craniocerebral injury 开放性颅脑损伤; Overseas Construction Council of India 印度海外建筑委员会
-Occidental	n. 西方
+Occidental	adj. 西方的
 Occipital	a. 枕部的, 枕骨的; n. 枕骨
 Occlude	vt. 使闭塞, 隔断, 挡住; vi. 咬合
 Occluded	v. 堵塞( occlude的过去式和过去分词 ); 阻隔; 吸收（气体）
@@ -58733,7 +58742,7 @@ Opus	n. 作品
 Opv	[医][=oral polio vaccine]口服脊髓灰质炎疫苗
 Opy	[医]眼, 视力
 Oq	abbr. oil quench 油淬火的; overmation quotient 过量信息份额
-Or	conj. 或
+Or	conj. 或; conj. 或者
 Ora	n. 奥拉
 Orac	[医]自由基吸收容量
 Oracle	n. 甲骨文
@@ -59212,7 +59221,7 @@ Otte	[人名] 奥特
 Otter	n. 水獭
 Otters	n. 水獭
 Otto	n. 奥托
-Ottoman	n. 奥斯曼
+Ottoman	n. 软垫凳
 Ottomans	n. 软凳
 Otts	abbr. outgoing trunk testing system 出局中继线测试系统; outgoing trunk transmission system 出局中继线传输系统
 Otus	n. 〔动〕木叶鸮
@@ -60025,7 +60034,7 @@ PVR	abbr. 精密电压基准（Precision Voltage Reference）；个人录像�
 PWC	abbr. 印刷线路卡（Printed Wiring Card）
 PWL	abbr. 能级（Power Level）；功率瓦特级（Power Watt Level）；电平
 PYE	派伊(姓氏)
-Pa	n. 宾夕法尼亚
+Pa	n. 爸
 Paa	泛美航空公司(美国); [化] 光子活化分析
 Paac	[医][=polyallyl acetate]聚醋酸烯丙酯
 Paaj	[医] 漆树皮炎(阿根廷)
@@ -60271,7 +60280,7 @@ Palindrome	n. 回文, 回文结构; [化] 回文对称; 旋转对称
 Paling	n. 木栅, 围篱
 Palings	n. 木栏, 围篱
 Palisade	n. 栅栏
-Palisades	n. 帕利塞兹
+Palisades	n. 栅栏
 Palk	Strait保克海峡(在印度半岛东南端和斯里兰卡岛之间)
 Pall	n. 幕; n. 棺罩
 Palla	n. (Palla)人名；(法、意、葡、罗、捷)帕拉；(西)帕利亚
@@ -60991,7 +61000,7 @@ Patronizingly	adv. 自以为高人一等地
 Patrons	n. 赞助人
 Patronymic	a. 源于父名的; n. 父系的姓, 源于父名的姓
 Pats	v. 轻拍
-Patsy	n. 帕齐
+Patsy	n. 替罪羊
 Patt	[计]= Partial Automatic Translation Technique,半自动翻译技术
 Patted	v. 轻拍
 Patten	n. 木套鞋, 木底鞋; [医] 屐(髋关节病患者用)
@@ -62777,7 +62786,7 @@ Pipit	n. 鹨
 Pipkin	n. 小瓦罐, 小金属锅
 Pipp	[人名] 皮普
 Pippa	n. 皮帕(f.)
-Pippin	n. 皮平
+Pippin	n. 苹果品种
 Pips	n. 果核; n. 点
 Pipsqueak	n. 矮小的人, 小人物, 无足轻重的东西
 Pipy	a. 管状的, 有管的, 发尖声的
@@ -63797,7 +63806,7 @@ Poodle	n. 贵宾犬
 Poof	int. 噗
 Poofter	n. <澳俚>脂粉气的男子, 搞同性恋的男子
 Poofy	a. <俚>(男子)脂粉气的, 搞同性恋的
-Pooh	n. 维尼
+Pooh	int. 呸
 Pook	[人名] [英格兰人姓氏] 普克绰号，来源于中世纪英语，含义是“妖魔”(goblin,evil spirit)
 Pool	n. 水池
 Poole	n. 普尔
@@ -64538,6 +64547,7 @@ Prefatory	a. 前言的, 序言的
 Prefect	n. 级长
 Prefectural	a. 县的
 Prefecture	n. 县; n. 辖区
+Prefectures	(prefecture 的复数) n. 地方长官的职位(或辖区), 县; [法] 县长的职权, 地方长官的职权
 Prefer	v. 更喜欢
 Preferable	adj. 更好的
 Preferably	adv. 最好
@@ -65541,7 +65551,7 @@ Protend	v. (使)伸出, (使)伸展
 Proteolytic	a. 解朊的, 水解蛋白质的, 蛋白水解作用的; [化] 解蛋白的; 分解蛋白的
 Proteomics	蛋白质组学
 Protest	n. 抗议
-Protestant	n. 新教徒
+Protestant	n. 抗议者
 Protestantism	n. 新教
 Protestants	n. 新教徒
 Protestation	n. 声明, 断言, 反对, 抗议; [法] 抗议, 异议, 反对
@@ -65673,7 +65683,7 @@ Pru	n. (Pru)人名；(缅)布鲁; abbr. 外围阻力单位（Peripheral Resi
 Prude	n. 拘谨的人
 Prudence	n. 谨慎
 Prudent	adj. 谨慎的
-Prudential	n. 保诚
+Prudential	adj. 谨慎的
 Prudently	adv. 谨慎地；慎重地
 Prudery	n. 拘守礼仪, 假正经行为
 Prudhoe	Bay 普拉德霍湾(靠美国阿拉斯加州北部,附近地区富石油和天然气)
@@ -67366,7 +67376,7 @@ Randomizer	n. 随机化器
 Randomizers	n. 随机化器
 Randomly	adv. 随机地
 Randomness	n. 随机性
-Randy	n. 兰迪
+Randy	adj. 好色的
 Rane	n. 美国莱恩（公司）; n. (Rane)人名；(芬、塞、瑞典)拉内
 Rang	v. 响
 Range	n. 范围
@@ -70151,7 +70161,7 @@ Rhas	(rha 的复数) abbr. recombinant human albumin 重组人白蛋白
 Rhc	abbr. rubber hydrocarbon 橡胶烃
 Rhd	[医][=doctor of rehabilitation]康复博士
 Rhe	[医] 流值(流度单位)
-Rhea	n. 瑞亚
+Rhea	n. 美洲鸵
 Rhee	n. 李
 Rhel	n. RHEL
 Rheme	n. [语]表位,述位(指为主体提供新信息的句子成分)
@@ -70281,7 +70291,7 @@ Richness	n. 丰富
 Richter	n. 里氏
 Richtext	n. 富文本
 Ricin	n. 篦麻毒; [化] 蓖麻毒; 蓖麻子白蛋白
-Rick	n. 里克
+Rick	v. 扭伤
 Rickard	n. (Rickard)人名；(法)里卡尔；(英、瑞典)里卡德
 Rickenbacker	里肯巴克（男子名）
 Rickets	n. 佝偻病; [医] 佝偻病
@@ -70834,8 +70844,8 @@ Rof	abbr. reporting organizational-file 组织档案报告
 Roff	roff语言
 Rofl	n. 笑翻
 Rog	abbr. 货已收到, 凭单（Receipt Of Goods）
-Roger	n. 罗杰
-Rogers	n. 罗杰斯
+Roger	int. 收到
+Rogers	int. 收到
 Roget	罗热(姓氏)
 Rogo	[地名] [布基纳法索、尼日利亚] 罗戈
 Rogue	n. 流氓
@@ -71202,7 +71212,7 @@ Routledge	n. 劳特利奇（姓氏, 出版社名称）
 Roux	n. 面糊
 Rov	abbr. remotely-operated vehicle 远程遥控车
 Rove	v. 漫游
-Rover	n. 漫游者
+Rover	n. 漫游者; n. 流浪者
 Rovers	n. 漫游者
 Roving	adj. 漫游的
 Row	n. 排
@@ -72623,7 +72633,7 @@ Sawn	v. 锯
 Saws	n. 锯子
 Sawtooth	n. 锯齿
 Sawy	n. (Sawy)人名；(阿拉伯)萨维
-Sawyer	n. 索耶
+Sawyer	n. 锯木工
 Sax	n. 萨克斯
 Saxe	n. 撒克逊蓝(一种染料), 蛋白照相纸
 Saxifrage	n. 虎耳草; [医] 虎耳草[属植物], 锐齿茴芹
@@ -73072,7 +73082,7 @@ Scorpion	n. 蝎子
 Scorpions	n. 蝎子
 Scorsese	n. 斯科塞斯
 Scot	n. 苏格兰人
-Scotch	n. 苏格兰
+Scotch	v. 制止
 Scotia	n. 斯科舍
 Scotland	n. 苏格兰
 Scotoma	n. 暗点, 盲点; [医] 暗点, 盲点
@@ -74268,7 +74278,7 @@ Sext	n. 第四段祷告
 Sextant	n. 六分仪
 Sextet	n. 六重唱, 六重唱曲, 六重奏, 六重唱的演出小组, 曲棍球队; [计] 六位字节
 Sexting	n. 色情短信
-Sexton	n. 塞克斯顿
+Sexton	n. 教堂司事
 Sextuplet	n. 六胞胎之一, 六个一组; [医] 六胎儿
 Sexual	adj. 性的
 Sexuality	n. 性取向
@@ -75471,7 +75481,7 @@ Singleness	n. 单一, 真诚, 独身
 Singlequote	n. 单引号
 Singles	n. 单身; n. 单打
 Singlet	n. 背心
-Singleton	n. 单例
+Singleton	n. 单个; n. 单例
 Singling	v. 挑出
 Singly	adv. 单独地
 Sings	v. 唱歌
@@ -75994,7 +76004,7 @@ Slinging	v. 投掷
 Slings	n. 弹弓
 Slingshot	n. 弹弓
 Slink	vi. 鬼鬼祟祟地走, (动物)早产; vt. 早产; n. 鬼鬼祟祟的人, 早产的动物
-Slinky	n. 弹簧玩具
+Slinky	adj. 苗条的
 Slip	v. 滑倒
 Slipcover	n. 封套, 套子, 沙发套
 Slipcovered	n. 沙发套；套子；覆盖物; vt. 给…加封套
@@ -76908,7 +76918,7 @@ Sonja	n. 索尼娅
 Sonn	abbr. sonnets 十四行诗
 Sonnet	n. 十四行诗
 Sonnets	n. 十四行诗
-Sonny	n. 桑尼
+Sonny	n. 小伙子
 Sono	abbr. 超音波；索诺（手机品牌）
 Sonogram	语图
 Sonography	n. [医]超声波检查法, 超声波扫描术
@@ -77812,7 +77822,7 @@ Sprinters	n. 短跑运动员
 Sprinting	n. 冲刺
 Sprints	n. 冲刺
 Sprit	n. 斜撑帆杆
-Sprite	n. 雪碧
+Sprite	n. 精灵
 Sprites	n. 精灵
 Spritz	n. 喷,细的喷流; v. 喷
 Spritzer	n. 汽水, 汽酒
@@ -77913,7 +77923,9 @@ Squaring	v. 平方
 Squarish	a. 有点方的
 Squash	n. 壁球; n. 南瓜
 Squashed	adj. 压扁的
+Squashes	n. 拥挤的人群( squash的名词复数 ); 果汁汽水; 南瓜小果（主要种类为笋瓜 winter squash 和西葫芦 summer squash）; （软式）墙网球; v. 挤进( squash的第三人称单数 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
 Squashfs	n. SquashFS
+Squashing	vt. 把…压碎；把…压扁；镇压；挤压（squash的现在分词）
 Squashy	a. 又湿又软的, 柔软的, 熟透的
 Squat	v. 蹲
 Squats	n. 深蹲
@@ -78077,7 +78089,7 @@ Ssv	abbr. semi-submersible support vessel 半潜式支持船舰; ship-to-su
 Ssw	abbr. 南-西南（south - southwest）
 Ssx	[医][=sulfisoxazole]磺胺异？唑
 Ssz	abbr. pocket submarine 袖珍潜艇（代号）; specified strike zone 特别罢工区
-St	n. 街道
+St	n. 街
 Sta	abbr. 无线电台临时使用许可证（Special Temporary Authority）；航海训练协会（Sail Training Association）；科学技术局（ScienceandTechnology Agency）
 Stab	v. 刺
 Stabbed	v. 刺伤
@@ -78500,7 +78512,7 @@ Steffi	n. (Steffi)人名；(德)施特菲
 Steg	abbr. Supersonic Transport Evaluation Group 超音速运输评价组
 Stegosaur	剑龙
 Stegosaurus	n. 剑龙
-Stein	n. 斯坦
+Stein	n. 啤酒杯
 Steinbeck	n. 斯坦贝克
 Steinberg	n. 斯坦伯格（人名）
 Steiner	n. 施泰纳
@@ -82201,7 +82213,7 @@ Terrorize	v. 恐吓; v. 威胁
 Terrorized	v. 恐吓
 Terrorizing	v. 恐吓
 Terrors	n. 恐怖; n. 恐惧
-Terry	n. 特里
+Terry	n. 毛巾布
 Terrycloth	n. 毛巾布
 Ters	n. 源物体参数
 Terse	adj. 简洁的
@@ -83199,7 +83211,7 @@ Tissue	n. 组织
 Tissues	n. 纸巾
 Tit	n. 山雀
 Tita	n. (Tita)人名；(葡、罗、塞、意、刚(金)、喀)蒂塔
-Titan	n. 泰坦
+Titan	n. 巨人
 Titania	n. 泰坦妮亚
 Titanic	n. 泰坦尼克
 Titanium	n. 钛
@@ -83492,7 +83504,7 @@ Tolstoy	n. 托尔斯泰
 Tolt	abbr. total on-line testing 总联机测试
 Tolu	n. 塔鲁香脂
 Toluene	n. 甲苯; [化] 甲苯
-Tom	n. 汤姆
+Tom	n. 雄猫
 Toma	n. 生田斗真（日本艺人）
 Tomahawk	n. 战斧
 Tomas	n. 托马斯
@@ -84757,7 +84769,7 @@ Trow	v. 相信, 想
 Trowbridge	特罗布里奇[英国英格兰南部城镇](威尔特郡首府)
 Trowel	n. 泥铲, 泥刀; vt. 用泥铲涂
 Trox	谷象虫
-Troy	n. 特洛伊
+Troy	n. 金衡制
 Troyes	n. 特鲁瓦（法国城市）
 Trp	[化] 色氨酸
 Trpa	[医][=tryptophan-rich prealbumin]富含色氨酸前白蛋白
@@ -84984,7 +84996,7 @@ Tucc	[计] 三角式大学计算中心
 Tuch	[人名] 塔奇
 Tuck	v. 塞入
 Tucked	v. 塞进
-Tucker	n. 塔克
+Tucker	n. 食物
 Tuckett	n. (Tuckett)人名；(英)塔克特
 Tucking	v. 塞入
 Tucks	v. 塞入
@@ -85204,7 +85216,7 @@ Tutt	abbr. tropical upper-tropospherictrouth 热带对流层上部槽
 Tutte	n. (Tutte)人名；(德)图特
 Tutti	n. 全奏
 Tuttle	[计] 托特
-Tutu	n. 图图
+Tutu	n. 芭蕾舞裙
 Tuum	<拉>n.你的
 Tuv	n. 德国莱茵（公司名）
 Tuvalu	图瓦卢[西太平洋岛国](旧称埃利斯群岛)
@@ -85245,7 +85257,7 @@ Tw	abbr. 工具车（Tool Wagon）；双心导线（Twin Wire）；台风警�
 Twa	n. 环球航空
 Twaddle	n. 废话, 蠢话; vi. 讲废话
 Twae	n. & adj.<苏格兰> = twa
-Twain	n. 吐温
+Twain	n. 二
 Twang	n. 拨弦声; n. 鼻音
 Twangy	似弦声的
 Twas	phr. 那是
@@ -85323,11 +85335,15 @@ Twists	n. 扭曲; n. 转折
 Twisty	adj. 曲折的
 Twit	n. 傻瓜
 Twitch	v. 抽搐
+Twitched	vt.& vi. （使）抽动, （使）颤动（twitch的过去式与过去分词形式）
 Twitcher	n. 观察研究稀有鸟类的人
+Twitches	n. （使）抽动, （使）颤动, （使）抽搐( twitch的名词复数 )
 Twitching	v. 抽搐
 Twitchy	adj. 紧张的
 Twitter	n. 推特
+Twittered	n. 微博客, 鸟叫声; vt. 吱吱叫；嘁嘁喳喳地讲
 Twittering	n. 呢喃
+Twitters	n. （鸟）叽叽喳喳的叫声( twitter的名词复数 ); 格格的笑声; 一个网站名称
 Twm	abbr. traveling-wave maser 行波微波激射器
 Two	num. 二; num. 两个
 Two-edged	a. 双刃的
@@ -86821,8 +86837,8 @@ Unio	n. 珠蚌属动物
 Union	n. 工会; n. 联盟
 Unionised	a. <主英> = unionized
 Unionism	n. 工会主义
-Unionist	n. 工会主义者
-Unionists	n. 工会主义者
+Unionist	n. 工会会员
+Unionists	n. 工会会员
 Unionization	n. 工会化
 Unionize	vi.vt. (使)成立工会, (使)加入工会
 Unionized	adj. 工会化的
@@ -89690,7 +89706,7 @@ Vyos	n. VyOS
 Vyse	[人名] 维斯
 Vz	abbr. virtual zero 虚零
 Vzv	abbr. 水痘带状疱疹病毒（varicella zoster virus）
-W	n. 西
+W	n. W
 W-b	abbr. Wilkes-Barre, Pennsylvania 宾夕法尼亚州维尔克斯-巴雷
 W-l	abbr. wins-losses 胜-负
 W-s	[医][=watt-seconds]瓦秒（焦耳-热量单位）
@@ -90613,7 +90629,7 @@ Wells	n. 井
 Wellspring	n. 水源, 泉源
 Welly	n. 长筒雨靴；长筒胶靴
 Wels	n. [鱼]六须鲇(产于中欧和东欧的淡水鱼,重者可达180克)
-Welsh	adj. 威尔士的
+Welsh	v. 赖账
 Welshman	n. 威尔士人
 Welt	n. 鞭痕
 Weltanschauung	n. 世界观, 人生观
@@ -90797,7 +90813,7 @@ Wheelbase	n. 轴距
 Wheelchair	n. 轮椅
 Wheelchairs	n. 轮椅
 Wheeled	adj. 有轮的
-Wheeler	n. 惠勒
+Wheeler	n. 车轮制造者
 Wheelhouse	n. 驾驶室
 Wheelie	n. 翘头
 Wheeling	n. 旋转
@@ -90905,7 +90921,7 @@ Whispery	a. 轻声的
 Whist	interj. 嘘, 肃静; a. 无声的, 安静的; n. 惠斯特牌戏
 Whistle	n. 哨子; n. 口哨
 Whistled	v. 吹口哨
-Whistler	n. 惠斯勒
+Whistler	n. 吹口哨的人
 Whistles	n. 口哨
 Whistling	n. 吹口哨
 Whiston	n. (Whiston)人名；(英)惠斯顿
@@ -92156,7 +92172,6 @@ Xact	abbr. exact(ly) 精确的（地），准确的（地）（代号）; X 
 Xade	[地名] [博茨瓦纳] 达代
 Xan	n. 黄嘌呤（等于xanthine）
 Xanadu	n. 仙境
-Xanax	n. 阿普唑仑（药名）；赞安诺；相呐斯（镇静剂）；性药名
 Xanthe	n. 赞茜(f.)
 Xargs	n. xargs命令
 Xarm	横臂
@@ -93684,7 +93699,7 @@ abrs	abbr. 安全气囊式成员保护系统（Air Bag Restraint System）
 abrupt	adj. 突然的
 abruptly	adv. 突然
 abruptness	n. 突然, 唐突
-abs	n. 防抱死系统
+abs	n. 腹肌
 absa	n. (Absa)人名；(塞内)阿卜萨; 酰胺化牛血清白蛋白（amidated bovine serum albumin）
 absalom	押沙龙(《 圣经 》中 人物, 大卫王之第三子, 后因背叛其父被杀)
 abscess	n. 脓肿
@@ -94834,10 +94849,10 @@ affront	n. 侮辱
 affronted	a. 被冒犯的；被侮辱的
 afft	abbr. affidavit 宣誓书, （经陈诉者宣誓在法律上可采作证据的）书面陈述
 afge	abbr. 美国政府雇员联合会（American Federation of Government Employees）
-afghan	n. 阿富汗人
+afghan	n. 针织毯
 afghani	[经] 啊富汗尼
 afghanistan	n. 阿富汗
-afghans	n. 阿富汗人
+afghans	n. 针织毯
 afgu	abbr. Aerial Free Gunnery Unit 航空自由射击单元
 afh	[医][=air force hospital]空军医院
 afi	[计] 自动故障隔离
@@ -95190,7 +95205,7 @@ aided	v. 帮助
 aider	[法] 助手, 帮手, 辅助人
 aides	n. 助手
 aiding	v. 帮助
-aids	n. 艾滋病
+aids	n. 辅助工具; n. 艾滋病
 aie	abbr. 国际教育联盟（Alliance for International Education）；自适应图像增强器（Adaptive Image Enhancer）
 aiea	abbr. Agencia Internacional de Energia Atómica (Spanish=International Atomic Energy Agency) （西班牙语）国际原子能代理社
 aiee	[电] 美国电机工程学会
@@ -96025,10 +96040,10 @@ amazement	n. 惊奇
 amazes	v. 使惊讶
 amazing	adj. 惊人
 amazingly	adv. 惊人地
-amazon	n. 亚马逊
+amazon	n. 女战士
 amazonia	n. 亚马孙古陆, 亚马孙流域
 amazonian	adj. 亚马逊的
-amazons	n. 亚马逊
+amazons	n. 女战士
 amb	高级内存缓冲器（Advanced Memory Buffer）
 amba	n. 安巴（抽穗早型鸭茅品种）
 ambassador	n. 大使
@@ -96551,7 +96566,7 @@ anglophile	n. 亲英者
 anglophone	n. 英语使用者
 angola	n. 安哥拉
 angolan	adj. 安哥拉的
-angora	n. 安哥拉
+angora	n. 安哥拉毛
 angrier	adj. 更生气的
 angrily	adv. 愤怒地
 angry	adj. 生气的
@@ -96688,7 +96703,7 @@ annulled	v. 废除
 annulment	n. 废除
 annulus	n. 环, 环形物, 体环; [化] 环形缝; 环隙
 annum	[经] 一年
-annunciation	n. 天使报喜
+annunciation	n. 宣告
 anny	n. 安妮（女子名）
 ano	abbr. 无名的, 作者不详的（Anonymous的缩写）
 anoa	n. [动]小野牛(产于印度尼西亚西里伯岛)
@@ -97527,7 +97542,7 @@ arco	a. [音乐]以弓拉的
 arcs	n. 弧
 arcsine	n. 反正弦
 arctangent	n. 反正切
-arctic	n. 北极
+arctic	adj. 北极的; adj. 严寒的
 ard	[医] 急性呼吸道[疾]病
 arda	n. (Arda)人名；(土)阿尔达
 arden	n. 雅顿
@@ -98705,7 +98720,7 @@ augments	v. 增加
 augsburg	n. 奥格斯堡
 augur	n. 占卜官, 预言者; v. 预示, 预言
 augury	n. 预兆, 占卜
-august	n. 八月
+august	adj. 威严的
 augusta	n. 奥古斯塔
 augustan	a. (古罗马帝国皇帝)奥古斯都的, 奥古斯都时代的
 auguste	n. 笨拙型马戏团小丑
@@ -99292,7 +99307,7 @@ babbling	v. 唠叨
 babby	芭比（女子名）
 babcock	n. 巴布科克（美国发明家）；巴高克（美国公司名称）
 babe	n. 宝贝
-babel	n. 巴别塔
+babel	n. 嘈杂声
 babes	n. 宝贝
 babesiosis	n. 巴贝西虫病
 babi	n. 泛神教义；波斯神的信徒（等于Babism）
@@ -99962,7 +99977,7 @@ barium	n. 钡
 bark	n. 树皮
 barked	v. 吠叫
 barkeep	n. <美>酒吧间老板, 酒吧间招待
-barker	n. 巴克
+barker	n. 招揽员
 barking	v. 吠叫
 barkley	n. 巴克利
 barks	n. 树皮
@@ -100485,7 +100500,7 @@ beatriz	n. 比阿特丽斯
 beats	v. 打败
 beattie	n. (Beattie)人名；(英)贝蒂；(意)贝亚蒂耶
 beatty	n. 比蒂
-beau	n. 博
+beau	n. 情郎
 beauchamp	比彻姆
 beaucoup	<法> adj.非常多的
 beaufort	n. 博福特
@@ -100528,7 +100543,7 @@ becc	abbr. Boeing Engineering & Construction Company 波音工程和建筑
 bech	[人名] 贝克
 bechamel	n. 贝夏梅尔调味白汁
 becher	比彻(姓氏)
-beck	n. 贝克
+beck	n. 示意
 beckenham	n. 贝肯汉姆 (英国国会选区)
 becker	n. 贝克尔
 becket	n. 贝克特
@@ -100990,7 +101005,7 @@ beresford	n. (Beresford)人名；(英、西)贝雷斯福德
 beret	n. 贝雷帽
 berets	n. 贝雷帽
 beretta	n. 贝雷塔
-berg	n. 伯格
+berg	n. 冰山
 bergamo	贝加莫(意大利北部的一个城市)
 bergamot	n. 王子梨, 香柠檬; [医] 佛手柑, 香柑, 薄荷(俗名)
 bergen	n. 卑尔根
@@ -101248,7 +101263,7 @@ bhur	(印度, 巴基斯坦的)小山, 小丘
 bhut	n. (印度的)恶魔, 妖怪
 bhutan	n. 不丹
 bhutto	n. 布托
-bi	n. 铋
+bi	adj. 双性恋的
 bia	n. 美国移民局
 biafra	比夫拉[尼日利亚东南部一地区] , 比夫拉湾(几内亚湾一部分, 靠西非的赤道几内亚、喀麦隆和尼日利亚等国)
 biafran	a. 比夫拉的, 比夫拉人的
@@ -101277,7 +101292,7 @@ bibelot	n. <法>小摆设,小装饰品,微型书
 bibi	n. 周笔畅
 bibl	n. (Bibl)人名；(德)比布尔; abbr. 圣经的（biblical）；书目的（bibliographical）；参考书目（bibliography）
 bible	n. 圣经
-bibles	n. 圣经
+bibles	n. 宝典
 biblical	adj. 圣经的
 biblically	跟圣经相关
 bibliographer	n. 书志学家, 书目编制人
@@ -101428,7 +101443,7 @@ billiards	n. 台球
 billie	n. 比莉
 billing	n. 计费
 billingham	n. 白金汉（品牌名）；白金汉（英国一城镇）；比林汉姆（姓氏）
-billings	n. 比林斯
+billings	n. 营业额
 billingsgate	n. 粗俗话, 下流话
 billingsley	n. (Billingsley)人名；(英)比林斯利
 billington	n. (Billington)人名；(英)比林顿
@@ -101442,7 +101457,7 @@ billowing	adj. 翻腾的
 billows	n. 巨浪, 如波涛滚滚而来之物( billow的名词复数 ); v. 在波涛中翻滚( billow的第三人称单数 ); 扬起, 鼓起
 billowy	a. 巨浪似的, 汹涌的
 bills	n. 账单
-billy	n. 比利
+billy	n. 警棍
 biloxi	n. 比洛克西（美国密西西比州东南部城市）；比洛克西人（居住在密西西比河下游的一种印第安人）；比洛克西语（现已消亡）
 bilston	[英]比尔斯顿搪瓷器
 bilt	n. (Bilt)人名；(罗)比尔特
@@ -102133,7 +102148,7 @@ bloody	adj. 血腥的
 bloom	v. 开花
 bloomberg	[人名] 布隆伯格
 bloomed	v. 开花
-bloomer	n. 布鲁默
+bloomer	n. 大错
 bloomers	n. 灯笼裤
 bloomfield	n. 布卢姆菲尔德
 blooming	adj. 盛开的
@@ -102347,7 +102362,7 @@ bobbin	n. 线轴
 bobbing	v. 上下浮动
 bobble	v. 失误; v. 晃动
 bobblehead	摇头娃娃
-bobby	n. 鲍比
+bobby	n. 警察
 bobcat	n. 短尾猫
 bobcats	n. 山猫
 bobe	n. (Bobe)人名；(德、罗、塞、匈)博贝；(法)博布
@@ -102956,7 +102971,7 @@ bowels	n. 肠
 bowen	n. 鲍恩
 bower	n. 凉亭
 bowerbird	n. 园丁鸟(产于澳洲和新几内亚)
-bowers	n. 鲍尔斯
+bowers	n. 凉亭
 bowery	n. 鲍厄里
 bowes	n. (Bowes)人名；(英、西)鲍斯
 bowhunter	[体]弓猎手
@@ -102976,7 +102991,7 @@ bowlful	n. 一满碗
 bowline	n. 单套结；帆脚索
 bowling	n. 保龄球
 bowls	n. 碗
-bowman	n. 鲍曼
+bowman	n. 弓箭手
 bown	[人名] [英格兰人姓氏] 鲍恩 Boon的变体
 bowness	n. (Bowness)人名；(英)鲍内斯
 bowr	[医][=bilateran ovariam resection]双侧卵巢楔形切除术
@@ -103082,7 +103097,7 @@ brackley	n. (Brackley)人名；(英)布拉克利
 bracknell	n. 布拉克内尔（英国英格兰伯克郡东部城市名）
 bract	n. 苞片, 苞; [医] 苞, 苞片
 bracts	n. 苞片
-brad	n. 布拉德
+brad	n. 曲头钉
 bradbury	n. 布拉德伯里
 braddock	n. 布拉多克
 bradenton	n. 布雷登顿
@@ -103688,7 +103703,7 @@ brouhaha	n. 吵闹, 骚动
 brow	n. 眉毛
 browbeat	vt. 对...吹胡子瞪眼睛, 吓唬
 browbeaten	browbeat的过去分词
-brown	n. 布朗
+brown	adj. 棕色的
 browne	n. 布朗
 browned	v. 变褐
 brownfield	n. 棕地
@@ -104074,7 +104089,7 @@ bullied	v. 欺负
 bullies	n. 恶霸
 bullion	n. 金条
 bullish	adj. 看涨的
-bullock	n. 布洛克
+bullock	n. 阉牛
 bullpen	n. 牛棚
 bullring	n. 斗牛场
 bullrush	n. [植]芦苇, 香蒲, 纸草
@@ -105092,13 +105107,13 @@ cantilever	n. 悬臂
 cantilevered	a. 带悬臂的；带支架的
 cantina	n. 酒吧
 canto	n. 篇章
-canton	n. 广州
+canton	n. 州; n. 行政区
 cantona	[荷]坎托纳(半无光粘胶丝)
 cantonal	a. 州的, 行政区的
 cantonese	n. 粤语; n. 广东人
 cantonment	n. 宿营地
 cantons	n. 州; n. 县
-cantor	n. 康托尔
+cantor	n. 领唱者
 canute	n. 卡纽特（10世纪时的丹麦王）
 canvas	n. 帆布; n. 画布
 canvasback	n. (产于北美的)帆布潜鸭(因其背羽呈帆布色而得名)
@@ -105159,7 +105174,7 @@ capitals	n. 首都
 capitan	n. 卡皮坦
 capitated	a. 【植物学】头状的；头状花序的；【生物学】头状的；有圆头的; n. 【解剖学】头状骨, 腕部的大骨头
 capitation	n. 人头税, 每人均摊费; [经] 按人计算(收费), 人头税
-capitol	n. 国会大厦
+capitol	n. 州议会大厦
 capitulate	v. 投降
 capitulated	v. 投降
 capitulation	n. 投降
@@ -105394,7 +105409,7 @@ carmelo	n. 卡梅洛
 carmen	n. 卡门
 carmichael	n. 卡迈克尔
 carmina	n. (Carmina)人名；(意)卡尔米纳；(西、葡)卡米纳
-carmine	n. 卡迈恩
+carmine	n. 胭脂红
 carn	堆石标记
 carnaby	Street<英>卡纳比街(伦敦的一条街道,以时装出名), (年轻人的)时装
 carnage	n. 大屠杀
@@ -105530,7 +105545,7 @@ caruncle	n. 种阜, 肉冠, 肉阜; [医] 小阜, 肉阜
 caruso	n. 卡鲁索
 carve	v. 雕刻
 carved	v. 雕刻
-carver	n. 卡弗
+carver	n. 雕刻师
 carvery	烤肉餐馆
 carving	n. 雕刻
 carvings	n. 雕刻品
@@ -105760,7 +105775,7 @@ cathexis	[医] 聚精会神
 cathie	卡西（人名）
 cathode	n. 阴极
 cathodic	[计] 阴极的; [医] 阴极的, 负极的
-catholic	adj. 天主教的
+catholic	adj. 广泛的
 catholicism	n. 天主教
 catholicity	n. 普遍性, 宽容, 广泛性
 catholics	n. 天主教徒
@@ -105876,7 +105891,7 @@ cawley	n. (Cawley)人名；(英)考利
 caws	n. Carbon-Arc Welding 碳弧焊( caw的名词复数 ); v. Carbon-Arc Welding 碳弧焊( caw的第三人称单数 )
 caxton	卡克斯顿(姓氏, William, 1422?-1491, 英国第一位印刷家)
 cay	n. 珊瑚礁
-cayenne	n. 卡宴
+cayenne	n. 辣椒粉
 cayman	n. 开曼
 cayo	[地名] [伯利兹、厄瓜多尔、菲律宾] 卡约
 cays	(cay 的复数) n. 沙礁, 珊瑚礁, 沙洲
@@ -106483,7 +106498,7 @@ chalmers	n. 查尔默斯
 cham	n. 可汗
 chamber	n. 房间
 chambered	adj. 有内室的
-chamberlain	n. 张伯伦
+chamberlain	n. 管家
 chambermaid	n. 女服务员
 chambers	n. 房间
 chambray	n. 钱布雷绸
@@ -106518,7 +106533,7 @@ chancy	a. 不确定的, 偶然发生的
 chandelier	n. 枝形吊灯
 chandeliers	n. 枝形吊灯
 chandigarh	n. 昌迪加尔
-chandler	n. 钱德勒
+chandler	n. 杂货商
 chandon	n. (Chandon)人名；(法)尚东
 chandos	n. (Chandos)人名；(法)尚多斯；(英)钱多斯
 chandra	n. 钱德拉
@@ -106916,7 +106931,7 @@ cheval	glass(装于直立架上可转动的)穿衣镜
 chevalier	n. 骑士
 cheviot	(英国)切维厄特绵羊
 chevrolet	n. 雪佛兰
-chevron	n. 雪佛龙
+chevron	n. V形图案
 chevy	n. 雪佛兰
 chew	v. 咀嚼
 chewable	a. chew的变形
@@ -107023,7 +107038,7 @@ chilton	奇尔顿（地名）
 chim	n. （中文）詹（姓氏）
 chime	n. 钟声
 chimed	v. 敲响; v. 插话
-chimera	n. 嵌合体
+chimera	n. 幻想; n. 嵌合体
 chimeric	a. 妄想的, 荒诞不经的
 chimerical	a. 空想的
 chimes	n. 钟声
@@ -107872,7 +107887,7 @@ clematis	n. 铁线莲
 clemence	克莱曼斯
 clemency	n. 宽大
 clemens	n. 克莱门斯
-clement	n. 克莱门特
+clement	adj. 温和的
 clemente	n. (Clemente)人名；(西、意、葡、罗、瑞典)克莱门特
 clementina	n. 克莱门蒂娜（女子名）
 clementine	n. 克莱门汀
@@ -108408,7 +108423,7 @@ cockily	adv. 趾高气扬地, 自高自大地
 cockiness	n. 骄傲自大
 cocking	v. 竖起
 cockle	n. 鸟蛤, 鸟蛤壳, 小舟, 田间杂草, 褶皱; vi. 弄皱, 折皱, 起皱; vt. 使皱
-cockney	n. 伦敦佬
+cockney	n. 伦敦方言
 cockpit	n. 驾驶舱
 cockroach	n. 蟑螂
 cockroachdb	n. 蟑螂数据库
@@ -108706,7 +108721,7 @@ collectivize	vt. 使集体化
 collector	n. 收藏家
 collectors	n. 收藏家
 collects	v. 收集
-colleen	n. 科琳
+colleen	n. 少女
 college	n. 学院
 colleges	n. 学院
 collegial	a. 学校的, 大学的, 大学生的, 社团的
@@ -108724,7 +108739,7 @@ colliders	n. 碰撞体
 collides	v. 碰撞
 colliding	v. 碰撞
 collie	n. 牧羊犬
-collier	n. 科利尔
+collier	n. 煤矿工
 collieries	n. 煤矿
 colliers	n. 运煤船
 colliery	n. 煤矿
@@ -108848,7 +108863,7 @@ columba	n. 天鸽座; [建] 咖伦巴
 columbarium	n. 骨灰安置所; [法] 骨灰安置所, 骨灰库
 columbia	n. 哥伦比亚
 columbian	a. 哥伦比亚的, 哥伦布的, 美国的
-columbine	n. 哥伦拜恩
+columbine	n. 耧斗菜
 columbus	n. 哥伦布
 column	n. 专栏; n. 列
 columnar	a. 圆柱的, 圆筒形的, 分纵栏印刷或书写的; [医] 柱状的
@@ -109697,7 +109712,7 @@ congregation	n. 会众
 congregational	adj. 公理会的
 congregationalist	n. 公理会教友; a. 公理会的
 congregations	n. 集会; n. 会众
-congress	n. 国会
+congress	n. 代表大会; n. 国会
 congresses	n. 国会
 congressional	adj. 国会的
 congressman	n. 国会议员
@@ -109817,6 +109832,8 @@ conscription	n. 征兵
 conscripts	n. 应征士兵
 consecrate	vt. 把...供祭祀用, 奉献, 使神圣; a. 被献给神的, 神圣的
 consecrated	adj. 神圣的
+consecrates	n. 把…奉为神圣, 给…祝圣( consecrate的名词复数 ); 奉献; v. 把…奉为神圣, 给…祝圣( consecrate的第三人称单数 ); 奉献
+consecrating	v. 把…奉为神圣, 给…祝圣( consecrate的现在分词 ); 奉献
 consecration	n. 奉献
 consecutive	adj. 连续的
 consecutively	adv. 连续地
@@ -109907,7 +109924,7 @@ conspire	v. 密谋
 conspired	v. 共谋
 conspiring	v. 共谋
 const	n. 常量
-constable	n. 康斯特布尔
+constable	n. 警员
 constables	n. 警察
 constabulary	n. 警察部队
 constance	n. 康斯坦丝
@@ -110733,7 +110750,7 @@ cosworth	n. (Cosworth)人名；(英)科斯沃思
 cosy	adj. 舒适的
 cot	n. 小床
 cota	n. (Cota)人名；(塞)措塔；(英、西、意、葡)科塔; abbr. 持证助理作业治疗师（certified occupational therapy assistant）
-cote	n. 科特
+cote	n. 禽舍
 coterie	n. 同人, 圈内人, 小集团
 coterminous	a. 相连的, 连接的
 cotillion	n. 一种类似四对舞伴方块舞的交际舞, 一种不断更换舞伴的轻快交谊舞
@@ -112537,7 +112554,7 @@ daks	裤子
 dal	n. 数据访问层
 dalai	n. 达赖
 dalby	n. (Dalby)人名；(法、挪)达尔比；(英)多尔比; 多尔比
-dale	n. 戴尔
+dale	n. 山谷
 dalek	n. & adj.(英国广播公司科学幻想电视节目中机器人)戴立克(的)
 dales	n. 山谷
 daley	n. 戴利
@@ -112837,7 +112854,7 @@ dav	abbr. 美国残废退伍军人组织（Disabled American Veterans）
 dava	abbr. Defense Audiovisual Agency 防御视音频设备机构
 davao	n. 达沃
 dave	n. 戴夫
-davenport	n. 达文波特
+davenport	n. 长沙发
 daventry	n. (Daventry)人名；(英)达文特里
 daver	n. (Daver)人名；(法、土)达韦尔
 davey	n. 戴维(David 的昵称)(m.)
@@ -113160,7 +113177,7 @@ debridement	n. 清创术; [医] 清创术
 debrief	vt. 听取报告, 盘问
 debriefing	n. 汇报
 debris	n. 碎片
-debs	n. 德布斯
+debs	n. 初入社交界的少女
 debt	n. 债务
 debtor	n. 债务人
 debtors	n. 债务人
@@ -113813,6 +113830,9 @@ demander	n. 要求者
 demanding	adj. 要求高的
 demands	n. 要求
 demarcate	vt. 定界, 分开, 区别
+demarcated	v. 定…的界线, 区分( demarcate的过去式和过去分词 )
+demarcates	v. 定…的界线, 区分( demarcate的第三人称单数 )
+demarcating	v. 定…的界线, 区分( demarcate的现在分词 )
 demarcation	n. 分界
 demarche	n. 行动方针, 行动新方针
 dematerialization	非物质化
@@ -115181,7 +115201,7 @@ dipolar	a. 偶极的, 两极的; [医] 偶极的, 两极的
 dipole	n. 偶极子
 dipp	abbr. deep implant proton processing 深注入质子处理; Department of Industry Policy and Promotion 工业政策与促进局
 dipped	v. 浸; v. 下降
-dipper	n. 北斗星
+dipper	n. 长柄勺
 dipping	v. 浸
 dippy	a. 脑筋不正常的, 昏头昏脑的
 dips	n. 下降
@@ -115224,7 +115244,7 @@ dirge	n. 挽歌, 哀乐
 dirid	n. 目录ID
 dirigible	a. 可驾驶的; n. 飞船
 dirigiste	国家干预或统制经济的
-dirk	n. 德克
+dirk	n. 短剑
 dirl	v. <苏格兰>(使)震颤,(使)抖动
 dirlen	n. 目录长度
 dirname	n. 目录名
@@ -117620,7 +117640,7 @@ dyck	n. (Dyck)人名；(英、荷)戴克；(德、法)迪克
 dye	n. 染料
 dyed	adj. 染色的
 dyeing	n. 染色
-dyer	n. 戴尔
+dyer	n. 染工
 dyes	n. 染料
 dyestuff	n. 染料; [化] 染料
 dyet	[人名] 戴伊特
@@ -118923,7 +118943,7 @@ emerita	a. (妇女)荣誉退职的,退休后保留头衔的; n. 荣誉退休�
 emeritus	adj. 荣誉退休的
 emerson	n. 爱默生
 emersonian	n. 爱默生的拥护者或模仿者; a. 爱默生的；与爱默生有关的
-emery	n. 埃默里
+emery	n. 金刚砂
 emes	(eme 的复数) [医][=encapsulated mediastinal effusion]纵隔周围积液
 emet	[医][=emeticum]（拉）吐剂
 emetic	n. 催吐剂; a. 引起呕吐的
@@ -118962,6 +118982,7 @@ emissions	n. 排放
 emissivity	n. (热)发射率; [化] 发射率; 热发射率; 比辐射率; 辐射系数; 热辐射系数
 emit	v. 发出
 emits	v. 发出
+emittance	[电] 由能源所幅射的每单位面积功率
 emitted	v. 发出; v. 排放
 emitter	n. 发射器
 emitters	n. 发射器
@@ -120260,7 +120281,7 @@ esteemed	adj. 受尊敬的
 estefan	n. (Estefan)人名；(西、阿拉伯)埃斯特凡
 estella	n. 埃斯特拉（女子名, 等于Estelle）
 estelle	n. 埃斯特尔
-ester	n. 埃斯特
+ester	n. 酯
 esters	n. 酯
 estes	n. 埃斯蒂斯
 esth	abbr. esthetic 感觉的（esthetic）
@@ -120602,7 +120623,7 @@ everard	n. 埃弗拉德(m.)
 everest	n. 珠穆朗玛峰
 everett	n. 埃弗雷特
 everglade	n. 湿地；沼泽草地
-everglades	n. 埃弗格莱兹
+everglades	n. 沼泽地
 evergreen	adj. 常绿的
 everitt	n. (Everitt)人名；(英)埃弗里特
 everlasting	adj. 永恒的
@@ -120631,8 +120652,10 @@ evi	n. (Evi)人名；(罗、塞、法、挪)埃维; abbr. 极值指数（Extr
 evian	n. 法国依云矿泉水；埃维昂（法国小镇）
 evict	v. 驱逐
 evicted	v. 驱逐; v. 赶出
+evicting	v. （依法从房屋里或土地上）驱逐, 赶出( evict的现在分词 )
 eviction	n. 驱逐
 evictions	n. 驱逐
+evicts	v. （依法从房屋里或土地上）驱逐, 赶出( evict的第三人称单数 )
 evidence	n. 证据
 evidenced	v. 证明
 evidences	n. 证据
@@ -121828,7 +121851,7 @@ farrell	n. 法雷尔
 farrer	法雷尔（人名）
 farrier	n. 蹄铁匠, 兽医
 farrington	n. (Farrington)人名；(英、西)法林顿
-farrow	n. 法罗
+farrow	n. 一窝小猪
 fars	[计]= File Analysis for Random access Storage,随机存取存储器的文件分析
 farsi	n. 波斯语
 farside	较远的, 那一边
@@ -122209,7 +122232,7 @@ felicia	n. 费利西娅
 felicitate	vt. 庆祝, 庆贺
 felicitous	a. 巧妙的, 极为适当的, 善于措辞的, 可喜的
 felicitously	adv. 恰当地, 适切地
-felicity	n. 费利西蒂
+felicity	n. 幸福
 feline	adj. 猫的; adj. 猫科的
 felipe	n. 费利佩
 felix	n. 费利克斯
@@ -123860,7 +123883,7 @@ forest	n. 森林
 forestal	a. forest（森林）的变形
 forestall	v. 预防; v. 阻止
 forested	adj. 森林覆盖的
-forester	n. 福雷斯特
+forester	n. 林务员
 foresters	n. 林务员
 forestland	n. 林地
 forestry	n. 林业
@@ -124331,7 +124354,7 @@ freelens	n. Freelens
 freeload	v. 吃白食, 不劳而获, [计]一种离线浏览主页的工具软件
 freeloader	n. 不速之客, 揩油的人
 freely	adv. 自由地
-freeman	n. 弗里曼
+freeman	n. 自由民
 freemans	n. 自由民, 自由人(非奴隶、农奴)；享有民权的人；公民
 freemantle	n. (Freemantle)人名；(英)弗里曼特尔
 freemason	n. 互济会会员; [法] 互济会
@@ -125251,7 +125274,7 @@ gano	abbr. Georgia Northern Railway Company <美国>佐治亚北方铁路�
 gans	n. 甘斯（姓氏）
 gant	n. 甘特图
 gantlet	n. 长手套, 夹笞刑
-gantry	n. 门架
+gantry	n. 龙门架
 ganymede	n. 伽倪墨得斯
 ganz	n. (Ganz)人名；(法)冈；(英、意、罗)甘兹；(西、瑞典)甘斯；(德)甘茨; 新西兰煤气协会（Gas Association of New Zealand）
 gao	n. 政府问责局
@@ -125309,7 +125332,7 @@ garment	n. 服装
 garments	n. 服装
 garmin	[医] 肉叶芸香硷
 garn	int. <英俚> 接着说下去! (用以表示怀疑)
-garner	n. 加纳
+garner	v. 获得; v. 收集
 garnered	v. 获得
 garnering	v. 收集
 garnet	n. 石榴石
@@ -126039,7 +126062,7 @@ gibber	vi. 急促而不清楚地说话, 傻乎乎地说话; [计] 混乱信�
 gibbering	v. （由于害怕或震惊而）急促不清地说, 叽里咕噜地说( gibber的现在分词 )
 gibberish	n. 胡言乱语
 gibbet	n. 绞首台, 绞刑; vt. 枭首示众, 当众侮辱(或嘲弄), 处绞刑
-gibbon	n. 吉本
+gibbon	n. 长臂猿
 gibbons	n. 长臂猿
 gibbous	a. 凸圆的, 凸状的, 驼背的; [医] 驼背的
 gibbs	n. 吉布斯
@@ -126664,7 +126687,7 @@ goc	总指挥官
 goch	[地名] [德国] 戈赫
 gock	n. <俚>臭而脏的东西
 goco	abbr. government-owned contractor-operated 政府所有但由承包人管理使用的
-god	n. 上帝
+god	n. 神; n. 上帝
 goda	n. (Goda)人名；(西、塞、捷、阿拉伯)戈达
 godard	n. 戈达尔
 godchild	n. 教子, 教女
@@ -126697,7 +126720,7 @@ godparent	n. 教父或教母
 gods	n. 神
 godsend	n. 天赐之物
 godson	n. 教子
-godspeed	n. 祝成功
+godspeed	n. 一路顺风
 godwin	n. 戈德温(m.)
 godzilla	n. 哥斯拉
 goe	海蚀洞
@@ -126840,7 +126863,7 @@ goofiness	n. 愚笨
 goofing	v. 犯错
 goofy	adj. 愚蠢的
 goog	蛋
-google	n. 谷歌
+google	v. 谷歌搜索
 googled	v. 谷歌搜索
 googles	n. 谷歌
 googletest	n. Google测试
@@ -126884,7 +126907,7 @@ gorgeously	adv. 华美地；辉煌地
 gorgeousness	n. 豪华；华丽
 gorges	n. 峡谷
 gorget	n. 护喉甲胃, (妇女用)肩布, 项链; [医] 有槽导子
-gorgon	n. 戈耳工
+gorgon	n. 丑妇
 gorgonzola	n. 戈尔根朱勒干酪
 gori	哥里[苏联格鲁吉亚中部城市](斯大林故乡)
 gorilla	n. 大猩猩
@@ -127456,7 +127479,7 @@ grievous	adj. 严重的
 grievously	adv. 严重地
 grif	[医][=gonadotropin release-inhibitory factor]促性腺激素释放抑制因子
 griff	[英方]深而狭的峡谷或沟壑
-griffin	n. 格里芬
+griffin	n. 狮鹫
 griffith	n. 格里菲斯
 griffiths	n. 格里菲思（姓氏）
 griffon	n. <希神>狮身鹫首的怪兽
@@ -128570,7 +128593,7 @@ hangs	v. 悬挂
 hangzhou	n. 杭州
 hanh	[地名] [蒙古] 汗赫
 hani	n. 哈尼族（中国少数民族之一）
-hank	n. 汉克
+hank	n. 一束
 hanker	vi. 渴望, 热切希望
 hankering	n. 渴望
 hankie	n. 手帕
@@ -129314,7 +129337,7 @@ hectares	n. 公顷
 hectic	adj. 繁忙的
 hectically	adv. hectic的变形
 hectolitre	n. <英>(容量单位)百升(略作hl.)
-hector	n. 赫克托
+hector	v. 威吓
 hectoring	v. 吓唬, 欺凌( hector的现在分词 )
 hed	abbr. 高能检波器（high-energy detector）；皮肤单位剂量
 hedda	n. 海达（女子名）
@@ -129606,7 +129629,7 @@ hercules	n. 赫拉克勒斯
 herd	n. 兽群; n. 牧群
 herdbook	n. 良种登记册
 herded	v. 放牧; v. 驱赶
-herder	n. 赫尔德
+herder	n. 牧人
 herders	n. 牧人
 herding	v. 放牧
 herds	n. 兽群
@@ -129653,7 +129676,7 @@ hermes	n. 爱马仕
 hermetic	adj. 密封的
 hermetically	adv. 奥妙, 密封, 不透气, 不漏气, 与外界隔绝; [计] 密封的
 hermit	n. 隐士
-hermitage	n. 冬宫
+hermitage	n. 隐居处
 hern	n. 苍鹭；青鹭
 hernandez	n. 埃尔南德斯
 hernando	埃尔南（人名）; 赫尔南多（美国城市）
@@ -130660,7 +130683,7 @@ hoosiers	n. 印第安纳人
 hoot	n. 猫头鹰叫声
 hootch	n. 私酒, 私运入的酒
 hooter	n. 呼喊的人, 汽笛, 号笛, 警笛
-hooters	n. 猫头鹰
+hooters	n. 喇叭
 hooting	v. 喊叫；鸣响；摄制（hoot的ing形式）
 hooton	胡顿(姓氏)
 hoover	n. 胡佛
@@ -131454,7 +131477,7 @@ hybrids	n. 杂交种; n. 混合动力车
 hyd	[医][=hydration]水合（作用）
 hyde	n. 海德
 hyderabad	n. 海得拉巴
-hydra	n. 九头蛇
+hydra	n. 水螅
 hydrangea	n. 八仙花属植物; [化] 绣球花; 绣球花属
 hydrant	n. 消防栓
 hydrate	v. 补水; v. 水合
@@ -131896,7 +131919,7 @@ icu	n. 重症监护室
 icus	(ICU 的复数) [计] 工业控制器, 指令控制器, 综合控制器, 接口控制器, 中断控制器
 icw	abbr. in compliance with 按照; 依从; in connection with 与…有关; 与…相连
 icy	adj. 冰冷的
-id	n. 身份证
+id	n. 身份; n. 本我
 ida	n. 艾达
 idah	[地名] [尼日利亚] 伊达
 idaho	n. 爱达荷
@@ -134086,7 +134109,7 @@ integrator	n. 集成商
 integrin	整联蛋白
 integrity	n. 正直; n. 完整
 integument	n. 覆盖物; [医] 体被, 皮, 珠被, 包膜
-intel	n. 英特尔
+intel	n. 情报
 intellect	n. 智力; n. 才智
 intellectual	adj. 智力的
 intellectualism	n. 理智主义
@@ -135561,7 +135584,7 @@ jasmine	n. 茉莉
 jaso	abbr. Japanese Automobile Standard Organization 日本汽车标准组织
 jason	n. 杰森
 jasp	abbr. jasper 碧玉; jasperoid 碧玉
-jasper	n. 贾斯珀
+jasper	n. 碧玉
 jass	abbr. Japan Architectural Standards Specifications 日本建筑标准规格; joint anti-satellite study 联合反卫星研究
 jat	n. 贾特人(分布在南亚次大陆的旁遮普等地)
 jate	abbr. Japan Approvals Institute for Telecommunications Equipment 日本电信设备认证学会
@@ -136114,7 +136137,7 @@ joseph	n. 约瑟夫
 josephine	n. 约瑟芬
 josephs	n. (Josephs)人名；(英、德)约瑟夫斯
 josephus	n. 约瑟夫斯
-josh	n. 乔希
+josh	v. 开玩笑
 joshi	乔希（人名）
 joshua	n. 约书亚
 josiah	n. 约西亚
@@ -136659,6 +136682,7 @@ kashmiri	n. 克什米尔语, 克什米尔人
 kasi	[地名] [印度] 迦尸（瓦拉纳西的古称）
 kasparov	n. (Kasparov)人名；(俄)卡斯帕罗夫
 kasper	卡斯帕
+kaspersky	n. 卡巴斯基
 kassel	卡塞尔[德意志联邦共和国东部城市]
 kast	abbr. kastilianisch (German=Castilian) （德语）卡斯提尔
 kat	[计] 代码地址转换
@@ -137030,7 +137054,7 @@ khakis	n. 卡其裤
 khaled	n. 卡勒德（人名）
 khalid	n. 哈立德
 khalil	n. 卡里尔（阿富汗、巴基斯坦男子名）
-khan	n. 汗
+khan	n. 可汗
 khans	n. 可汗
 khao	n. (Khao)人名；(越)考；(老、柬)考; 山丘（泰语）
 khar	abbr. Kharkov 哈尔科夫（苏联乌克兰东北部城市）
@@ -137930,7 +137954,7 @@ l-i	abbr. light output vs driving current characteristic 光输出-驱动
 l-l	abbr. brace long-leg brace 长带子（代号）
 l-p	abbr. low-pressure 低压
 l-w	abbr. Lee-White 李·怀特（法）
-la	n. 洛杉矶
+la	n. 啦
 laa	abbr. 轻型高射炮（Light Antiaircraft）；轻型高射炮兵
 laaf	n. 扁形面条
 laager	n. 车阵; vt. 布车阵; vi. 宿营于车阵中
@@ -138415,7 +138439,7 @@ laslett	n. (Laslett)人名；(英)拉斯利特
 laso	abbr. Latin American Solidarity Organization 拉丁美洲团结组织; London and Scottish Marine Oil 伦敦和苏格兰的海石油; Los Angeles Society of Ophthalmology 洛杉矶眼科学协会; low altitude search option 低空搜索选择方案
 lass	n. 少女
 lassen	n. 拉森
-lassie	n. 莱西
+lassie	n. 小姑娘
 lassitude	n. 疲倦, 疲乏, 无精神; [医] 倦怠
 lasso	n. 套索
 lassy	n. (Lassy)人名；(芬)拉叙
@@ -138728,7 +138752,7 @@ lds	abbr. 长途业务（Local Distribution Service）
 ldv	[医][=lactic dehydrogenase virus]乳酸脱氢酶病毒
 ldw	abbr. left defense wing (lacrosse) 左侧防御（长曲棍球）; loss damage waiver 损毁免责险
 le	n. 勒
-lea	n. 莉亚
+lea	n. 草地
 leaa	[计]= Law Enforcement Assistance Administration,法律实施辅助管理
 leach	v. 滤取
 leachate	[机] 沥滤液
@@ -139235,7 +139259,7 @@ leveraging	v. 利用
 leverhulme	n. (Leverhulme)人名；(英)利弗休姆
 levers	n. 杠杆
 levi	n. 利瓦伊
-leviathan	n. 利维坦
+leviathan	n. 庞然大物
 levied	v. 征收
 levies	n. 征税
 levin	n. 闪电
@@ -139480,7 +139504,7 @@ liechtenstein	n. 列支敦士登
 lied	v. 撒谎
 lieder	民谣, 抒情曲
 lief	adv. 欣喜, 宁愿; a. 乐意的, 亲爱的
-liege	n. 列日
+liege	n. 君主
 lien	n. 留置权
 liens	n. 留置权
 lier	n. 玻璃退火窑；躺卧者
@@ -141172,7 +141196,7 @@ m-s	abbr. minerals separation 选矿; Monday through Saturday 周一到�
 mEq	[医] 毫[克]当量
 mJy	毫央斯基
 mRNA	[化] 信使核糖核酸
-ma	n. 硕士
+ma	n. 妈
 ma'am	n. 夫人, 女王, 公主
 maa	abbr. 美国数学学会（Mathematical Association of America）；任务区分析区（Mission Area Analysis）；甲基胂酸（methanearsonic acid）；（美）飞机制造商协会（Manufacturers of Aircraft Association）
 maaa	abbr. Metropolitan Area Apparel Association 大都市的衣服协会
@@ -141329,7 +141353,7 @@ madmen	n. 疯子
 madness	n. 疯狂
 madonna	n. 麦当娜
 madra	n. (Madra)人名；(乌干)马德拉
-madras	n. 马德拉斯
+madras	n. 马德拉斯布
 madrasa	马德拉沙（穆斯林高等教育机构）
 madre	n. 母亲（西班牙语）
 madrid	n. 马德里
@@ -141492,7 +141516,7 @@ mailbag	n. 邮袋
 mailbox	n. 邮箱
 mailboxes	n. 邮箱
 mailed	v. 邮寄
-mailer	n. 梅勒
+mailer	n. 邮寄者
 mailfrom	n. 发件人
 mailgun	n. Mailgun
 mailhog	n. MailHog
@@ -141768,7 +141792,7 @@ mand	n. 祈使语（指以产生某种特定效果为目的的话语）
 mandala	n. 曼陀罗
 mandalay	n. 曼德勒
 mandamus	n. 命令书; vt. 发训令
-mandarin	n. 普通话
+mandarin	n. 官员; n. 橘子
 mandate	n. 授权
 mandated	v. 授权
 mandates	n. 授权; n. 命令
@@ -142013,12 +142037,12 @@ marcella	n. 马塞拉
 marcello	n. (Marcello)人名；(葡)马尔塞洛
 marcellus	马塞勒斯（男子名）
 marcelo	n. 马塞洛
-march	n. 三月
+march	v. 行进; v. 游行
 marchand	n. (Marchand)人名；(德、法)马尔尚；(英)马钱德；(西)马昌德
 marched	v. 行进; v. 游行
 marcher	n. 边界地区居民, 行进者, 游行者, 行军者
 marchers	n. 游行者
-marches	n. 马尔凯
+marches	v. 行进
 marchesa	<意> n.女侯爵, 侯爵夫人
 marchese	<意> n.侯爵
 marching	v. 行进
@@ -142142,7 +142166,7 @@ marlborough	n. 马尔伯勒
 marlene	n. 玛琳
 marler	n. (Marler)人名；(英)马勒
 marley	n. 马利
-marlin	n. 马林
+marlin	n. 枪鱼
 marlins	n. 枪鱼
 marlon	n. 马龙
 marlow	n. (Marlow)人名；(英、德)马洛; 马洛
@@ -142300,7 +142324,7 @@ masochist	n. 被虐待狂, 受虐待者; [医] 受虐狂者
 masochistic	adj. 受虐的
 masochistically	adv. masochistic的变形
 mason	n. 石匠
-masonic	adj. 共济会的
+masonic	adj. 石匠的
 masonry	n. 砖石结构
 masons	n. 泥瓦匠
 masque	n. 假面剧
@@ -142569,7 +142593,7 @@ maxt	abbr. maximum tight (fit) 最紧密（配合）
 maxton	马克斯顿（人名）
 maxtor	n. 迈拓（公司名称）
 maxwell	n. 麦克斯韦
-may	n. 五月
+may	v. 可能; v. 可以
 maya	n. 玛雅
 mayan	n. 玛雅
 mayb	abbr. may be 可能，也许
@@ -142581,7 +142605,7 @@ mayer	n. 迈耶
 mayes	梅斯（人名）
 mayfair	n. 梅费尔
 mayfield	n. (Mayfield)人名；(英、西)梅菲尔德
-mayflower	n. 五月花
+mayflower	n. 山楂花
 mayfly	n. 蜉蝣, 蜉蝣状钓饵
 mayhem	n. 混乱
 mayhew	n. (Mayhew)人名；(英)梅休
@@ -142861,7 +142885,7 @@ mdyl	[化] 嘧啶氧磷
 me	pron. 我
 mea	abbr. 维修工程分析（Maintenance Engineering Analysis）；β-巯基乙胺（β-Mercaptoethylamine）；沿航线最低高度（Minimum Enroute Altitude）
 meac	[医][=minimum effective analgesic concentration]最小有效镇痛浓度
-mead	n. 米德
+mead	n. 蜂蜜酒
 meade	n. 米德
 meadow	n. 草地
 meadowland	n. 草地, 牧场, (割制干草用的)饲料种植地
@@ -142934,7 +142958,7 @@ meb	abbr. military early bird 军队的早期导弹
 mec	abbr. 货币经济理事会（Monetary and Economic Council）；最经济控制（most economic control）
 meca	台面式晶体管
 mecc	abbr. meccanica (Italian=mechanic) （意大利语）技工，机械工，机修工
-mecca	n. 麦加
+mecca	n. 圣地
 meccano	(儿童)钢件结构玩具(商标名)
 mech	[化] 机械师
 mechanic	n. 技工
@@ -143380,7 +143404,7 @@ meridia	[医]西布曲明
 meridian	n. 子午线; n. 经络
 meridional	a. 南部的, 南欧的, 子午线的; n. 南欧人
 meringue	n. 蛋白酥皮
-merino	n. 美利奴
+merino	n. 美利奴羊
 meristem	n. 分生组织; [医] 分生组织
 merit	n. 优点
 merited	v. 值得
@@ -143894,7 +143918,7 @@ midget	n. 侏儒
 midgets	n. 侏儒
 midgley	n. (Midgley)人名；(英)米奇利
 midi	n. MIDI
-midland	n. 米德兰
+midland	n. 内陆
 midlands	n. 中部地区
 midler	n. (Midler)人名；(英)米德勒
 midlife	n. 中年
@@ -144061,7 +144085,7 @@ millennials	n. 千禧一代
 millennium	n. 千年
 miller	n. 磨坊主
 millers	n. 磨坊主
-millet	n. 米勒
+millet	n. 小米
 millett	n. (Millett)人名；(英)米利特
 milli	[计] 毫
 millibar	n. 毫巴; [医] 毫巴(压力单位)
@@ -144975,7 +144999,7 @@ molester	n. 性骚扰者
 molesting	v. 骚扰
 molesworth	n. (Molesworth)人名；(英)莫尔斯沃思
 molina	n. 莫利纳
-moll	n. 莫尔
+moll	n. 女友
 molla	n. (Molla)人名；(法、俄、意)莫拉；(西)莫利亚
 molland	n. (Molland)人名；(法、挪)莫兰
 mollie	n. 莫莉
@@ -145349,7 +145373,7 @@ morningside	莫宁赛德（地名）
 mornington	n. (Mornington)人名；(英)莫宁顿
 moro	n. 摩洛
 moroccan	adj. 摩洛哥的
-morocco	n. 摩洛哥
+morocco	n. 摩洛哥革
 moron	n. 傻瓜
 moronic	adj. 愚蠢的
 morons	n. 蠢人
@@ -145379,7 +145403,7 @@ morrison	n. 莫里森
 morrissey	n. 莫里西（姓）
 morristown	n. 莫里斯敦
 morro	n. [地]小丘, 岬角
-morrow	n. 莫罗
+morrow	n. 明天
 mors	[医] 死亡
 morse	n. 莫尔斯
 morsel	n. 一口
@@ -146168,7 +146192,7 @@ muru	[网络] 穆禄；鼋；育儿宝典
 mus	n. 鼠属
 musa	n. [电信]可变方向图的多元菱形天线( 亦作MUSA, Musa)
 muscadine	n. 圆叶葡萄
-muscat	n. 马斯喀特
+muscat	n. 麝香葡萄
 muscatel	n. 葡萄酒的一种, 麝香葡萄
 muscle	n. 肌肉
 muscled	adj. 肌肉发达的
@@ -146436,7 +146460,7 @@ myxy	<口> n.多发性黏液瘤病
 mz	abbr. 平均粒度（Mean Grain Size）；地中海区域（Mediterranean Zone）；中带（Middle Zone）；莫桑比克（Mozambique）
 mza	abbr. monozygotic twins reared apart 单卵双胎分开抚养
 mzee	<东非英语>n.老人
-n	n. 北
+n	n. N
 n't	adv. 不
 n-th	a. 第n个的；n倍的；最近的
 nRNA	[网络] 正常核糖核酸；转录物
@@ -147233,7 +147257,7 @@ nem	[医] 能母(儿童食物的营养价值单位,相当于1克母乳的热量
 nema	[医] 线虫
 nematode	n. 线虫
 nematodes	n. 线虫
-nemesis	n. 复仇女神
+nemesis	n. 克星; n. 报应
 nemi	abbr. National Electronics Manufacturing Initiative <美国>全国电子设备制造联合体; National Elevator Manufacturing Industry 全国电梯制造商行会
 nemo	n. 现场转播节目
 nems	abbr. near-earth magnetospheric satellite 近地磁层的卫星
@@ -147689,7 +147713,7 @@ nick	n. 刻痕; n. 缺口
 nicked	v. 偷
 nickel	n. 镍
 nickelback	五分钱合唱团
-nickelodeon	n. 尼克罗迪恩
+nickelodeon	n. 五分钱影院
 nickels	n. 五分镍币
 nicker	vi. 嘶叫, 闷笑; n. 马嘶, 闷笑
 nicki	尼基
@@ -148074,7 +148098,7 @@ nodular	a. 小节的, 地核状的, 小结节的; [医] 小结的, 结的;
 nodule	n. 小节, 小瘤, 小结节; [医] 结, 小结
 nodules	n. 结节
 noe	n. 诺厄
-noel	n. 诺埃尔
+noel	n. 圣诞颂歌
 noelle	n. 诺埃尔
 noempty	adj. 非空
 noes	n. 不, 拒绝, 否决票(no的复数); 不( no的名词复数 ); 拒绝; 反对票; 投反对票者
@@ -149230,7 +149254,7 @@ occasionally	adv. 偶尔
 occasioned	v. 引起
 occasions	n. 场合
 occi	abbr. open craniocerebral injury 开放性颅脑损伤; Overseas Construction Council of India 印度海外建筑委员会
-occidental	n. 西方
+occidental	adj. 西方的
 occipital	a. 枕部的, 枕骨的; n. 枕骨
 occlude	vt. 使闭塞, 隔断, 挡住; vi. 咬合
 occluded	v. 堵塞( occlude的过去式和过去分词 ); 阻隔; 吸收（气体）
@@ -150206,7 +150230,7 @@ opus	n. 作品
 opv	[医][=oral polio vaccine]口服脊髓灰质炎疫苗
 opy	[医]眼, 视力
 oq	abbr. oil quench 油淬火的; overmation quotient 过量信息份额
-or	conj. 或
+or	conj. 或; conj. 或者
 ora	n. 奥拉
 orac	[医]自由基吸收容量
 oracle	n. 甲骨文
@@ -150685,7 +150709,7 @@ otte	[人名] 奥特
 otter	n. 水獭
 otters	n. 水獭
 otto	n. 奥托
-ottoman	n. 奥斯曼
+ottoman	n. 软垫凳
 ottomans	n. 软凳
 otts	abbr. outgoing trunk testing system 出局中继线测试系统; outgoing trunk transmission system 出局中继线传输系统
 otus	n. 〔动〕木叶鸮
@@ -151353,7 +151377,7 @@ p-h	abbr. Prentice-Hall 批特洪公司出版社名; pressure-enthalpy (curv
 p-p	abbr. pee-pee (urine) 小便; peak-to-peak 从最大值到最小值; pellagra-preventive factor 抗糙皮病因子; push-pull 推挽式的
 p-q	abbr. phenol-hydroquinone (photographic developer) 苯酚氢醌（摄影显影剂）
 p-r	abbr. Pennsylvania-Reading Seashore Lines 宾夕法尼亚-雷丁海岸线线路
-pa	n. 宾夕法尼亚
+pa	n. 爸
 paa	泛美航空公司(美国); [化] 光子活化分析
 paac	[医][=polyallyl acetate]聚醋酸烯丙酯
 paaj	[医] 漆树皮炎(阿根廷)
@@ -151599,7 +151623,7 @@ palindrome	n. 回文, 回文结构; [化] 回文对称; 旋转对称
 paling	n. 木栅, 围篱
 palings	n. 木栏, 围篱
 palisade	n. 栅栏
-palisades	n. 帕利塞兹
+palisades	n. 栅栏
 palk	Strait保克海峡(在印度半岛东南端和斯里兰卡岛之间)
 pall	n. 幕; n. 棺罩
 palla	n. (Palla)人名；(法、意、葡、罗、捷)帕拉；(西)帕利亚
@@ -152319,7 +152343,7 @@ patronizingly	adv. 自以为高人一等地
 patrons	n. 赞助人
 patronymic	a. 源于父名的; n. 父系的姓, 源于父名的姓
 pats	v. 轻拍
-patsy	n. 帕齐
+patsy	n. 替罪羊
 patt	[计]= Partial Automatic Translation Technique,半自动翻译技术
 patted	v. 轻拍
 patten	n. 木套鞋, 木底鞋; [医] 屐(髋关节病患者用)
@@ -154104,7 +154128,7 @@ pipit	n. 鹨
 pipkin	n. 小瓦罐, 小金属锅
 pipp	[人名] 皮普
 pippa	n. 皮帕(f.)
-pippin	n. 皮平
+pippin	n. 苹果品种
 pips	n. 果核; n. 点
 pipsqueak	n. 矮小的人, 小人物, 无足轻重的东西
 pipy	a. 管状的, 有管的, 发尖声的
@@ -155123,7 +155147,7 @@ poodle	n. 贵宾犬
 poof	int. 噗
 poofter	n. <澳俚>脂粉气的男子, 搞同性恋的男子
 poofy	a. <俚>(男子)脂粉气的, 搞同性恋的
-pooh	n. 维尼
+pooh	int. 呸
 pook	[人名] [英格兰人姓氏] 普克绰号，来源于中世纪英语，含义是“妖魔”(goblin,evil spirit)
 pool	n. 水池
 poole	n. 普尔
@@ -155864,6 +155888,7 @@ prefatory	a. 前言的, 序言的
 prefect	n. 级长
 prefectural	a. 县的
 prefecture	n. 县; n. 辖区
+prefectures	(prefecture 的复数) n. 地方长官的职位(或辖区), 县; [法] 县长的职权, 地方长官的职权
 prefer	v. 更喜欢
 preferable	adj. 更好的
 preferably	adv. 最好
@@ -156867,7 +156892,7 @@ protend	v. (使)伸出, (使)伸展
 proteolytic	a. 解朊的, 水解蛋白质的, 蛋白水解作用的; [化] 解蛋白的; 分解蛋白的
 proteomics	蛋白质组学
 protest	n. 抗议
-protestant	n. 新教徒
+protestant	n. 抗议者
 protestantism	n. 新教
 protestants	n. 新教徒
 protestation	n. 声明, 断言, 反对, 抗议; [法] 抗议, 异议, 反对
@@ -156999,7 +157024,7 @@ pru	n. (Pru)人名；(缅)布鲁; abbr. 外围阻力单位（Peripheral Resi
 prude	n. 拘谨的人
 prudence	n. 谨慎
 prudent	adj. 谨慎的
-prudential	n. 保诚
+prudential	adj. 谨慎的
 prudently	adv. 谨慎地；慎重地
 prudery	n. 拘守礼仪, 假正经行为
 prudhoe	Bay 普拉德霍湾(靠美国阿拉斯加州北部,附近地区富石油和天然气)
@@ -158567,7 +158592,7 @@ randomizer	n. 随机化器
 randomizers	n. 随机化器
 randomly	adv. 随机地
 randomness	n. 随机性
-randy	n. 兰迪
+randy	adj. 好色的
 rane	n. 美国莱恩（公司）; n. (Rane)人名；(芬、塞、瑞典)拉内
 rang	v. 响
 range	n. 范围
@@ -161352,7 +161377,7 @@ rhas	(rha 的复数) abbr. recombinant human albumin 重组人白蛋白
 rhc	abbr. rubber hydrocarbon 橡胶烃
 rhd	[医][=doctor of rehabilitation]康复博士
 rhe	[医] 流值(流度单位)
-rhea	n. 瑞亚
+rhea	n. 美洲鸵
 rhee	n. 李
 rhel	n. RHEL
 rheme	n. [语]表位,述位(指为主体提供新信息的句子成分)
@@ -161482,7 +161507,7 @@ richness	n. 丰富
 richter	n. 里氏
 richtext	n. 富文本
 ricin	n. 篦麻毒; [化] 蓖麻毒; 蓖麻子白蛋白
-rick	n. 里克
+rick	v. 扭伤
 rickard	n. (Rickard)人名；(法)里卡尔；(英、瑞典)里卡德
 rickenbacker	里肯巴克（男子名）
 rickets	n. 佝偻病; [医] 佝偻病
@@ -162035,8 +162060,8 @@ rof	abbr. reporting organizational-file 组织档案报告
 roff	roff语言
 rofl	n. 笑翻
 rog	abbr. 货已收到, 凭单（Receipt Of Goods）
-roger	n. 罗杰
-rogers	n. 罗杰斯
+roger	int. 收到
+rogers	int. 收到
 roget	罗热(姓氏)
 rogo	[地名] [布基纳法索、尼日利亚] 罗戈
 rogue	n. 流氓
@@ -162403,7 +162428,7 @@ routledge	n. 劳特利奇（姓氏, 出版社名称）
 roux	n. 面糊
 rov	abbr. remotely-operated vehicle 远程遥控车
 rove	v. 漫游
-rover	n. 漫游者
+rover	n. 漫游者; n. 流浪者
 rovers	n. 漫游者
 roving	adj. 漫游的
 row	n. 排
@@ -163668,7 +163693,7 @@ sawn	v. 锯
 saws	n. 锯子
 sawtooth	n. 锯齿
 sawy	n. (Sawy)人名；(阿拉伯)萨维
-sawyer	n. 索耶
+sawyer	n. 锯木工
 sax	n. 萨克斯
 saxe	n. 撒克逊蓝(一种染料), 蛋白照相纸
 saxifrage	n. 虎耳草; [医] 虎耳草[属植物], 锐齿茴芹
@@ -164116,7 +164141,7 @@ scorpion	n. 蝎子
 scorpions	n. 蝎子
 scorsese	n. 斯科塞斯
 scot	n. 苏格兰人
-scotch	n. 苏格兰
+scotch	v. 制止
 scotia	n. 斯科舍
 scotland	n. 苏格兰
 scotoma	n. 暗点, 盲点; [医] 暗点, 盲点
@@ -165312,7 +165337,7 @@ sext	n. 第四段祷告
 sextant	n. 六分仪
 sextet	n. 六重唱, 六重唱曲, 六重奏, 六重唱的演出小组, 曲棍球队; [计] 六位字节
 sexting	n. 色情短信
-sexton	n. 塞克斯顿
+sexton	n. 教堂司事
 sextuplet	n. 六胞胎之一, 六个一组; [医] 六胎儿
 sexual	adj. 性的
 sexuality	n. 性取向
@@ -166515,7 +166540,7 @@ singleness	n. 单一, 真诚, 独身
 singlequote	n. 单引号
 singles	n. 单身; n. 单打
 singlet	n. 背心
-singleton	n. 单例
+singleton	n. 单个; n. 单例
 singling	v. 挑出
 singly	adv. 单独地
 sings	v. 唱歌
@@ -167038,7 +167063,7 @@ slinging	v. 投掷
 slings	n. 弹弓
 slingshot	n. 弹弓
 slink	vi. 鬼鬼祟祟地走, (动物)早产; vt. 早产; n. 鬼鬼祟祟的人, 早产的动物
-slinky	n. 弹簧玩具
+slinky	adj. 苗条的
 slip	v. 滑倒
 slipcover	n. 封套, 套子, 沙发套
 slipcovered	n. 沙发套；套子；覆盖物; vt. 给…加封套
@@ -167952,7 +167977,7 @@ sonja	n. 索尼娅
 sonn	abbr. sonnets 十四行诗
 sonnet	n. 十四行诗
 sonnets	n. 十四行诗
-sonny	n. 桑尼
+sonny	n. 小伙子
 sono	abbr. 超音波；索诺（手机品牌）
 sonogram	语图
 sonography	n. [医]超声波检查法, 超声波扫描术
@@ -168855,7 +168880,7 @@ sprinters	n. 短跑运动员
 sprinting	n. 冲刺
 sprints	n. 冲刺
 sprit	n. 斜撑帆杆
-sprite	n. 雪碧
+sprite	n. 精灵
 sprites	n. 精灵
 spritz	n. 喷,细的喷流; v. 喷
 spritzer	n. 汽水, 汽酒
@@ -168956,7 +168981,9 @@ squaring	v. 平方
 squarish	a. 有点方的
 squash	n. 壁球; n. 南瓜
 squashed	adj. 压扁的
+squashes	n. 拥挤的人群( squash的名词复数 ); 果汁汽水; 南瓜小果（主要种类为笋瓜 winter squash 和西葫芦 summer squash）; （软式）墙网球; v. 挤进( squash的第三人称单数 ); 将（某人[某物]）压扁; 将（某人[某物]）向某方挤; 平定（叛乱等）
 squashfs	n. SquashFS
+squashing	vt. 把…压碎；把…压扁；镇压；挤压（squash的现在分词）
 squashy	a. 又湿又软的, 柔软的, 熟透的
 squat	v. 蹲
 squats	n. 深蹲
@@ -169120,7 +169147,7 @@ ssv	abbr. semi-submersible support vessel 半潜式支持船舰; ship-to-su
 ssw	abbr. 南-西南（south - southwest）
 ssx	[医][=sulfisoxazole]磺胺异？唑
 ssz	abbr. pocket submarine 袖珍潜艇（代号）; specified strike zone 特别罢工区
-st	n. 街道
+st	n. 街
 sta	abbr. 无线电台临时使用许可证（Special Temporary Authority）；航海训练协会（Sail Training Association）；科学技术局（ScienceandTechnology Agency）
 stab	v. 刺
 stabbed	v. 刺伤
@@ -169543,7 +169570,7 @@ steffi	n. (Steffi)人名；(德)施特菲
 steg	abbr. Supersonic Transport Evaluation Group 超音速运输评价组
 stegosaur	剑龙
 stegosaurus	n. 剑龙
-stein	n. 斯坦
+stein	n. 啤酒杯
 steinbeck	n. 斯坦贝克
 steinberg	n. 斯坦伯格（人名）
 steiner	n. 施泰纳
@@ -173127,7 +173154,7 @@ terrorize	v. 恐吓; v. 威胁
 terrorized	v. 恐吓
 terrorizing	v. 恐吓
 terrors	n. 恐怖; n. 恐惧
-terry	n. 特里
+terry	n. 毛巾布
 terrycloth	n. 毛巾布
 ters	n. 源物体参数
 terse	adj. 简洁的
@@ -174125,7 +174152,7 @@ tissue	n. 组织
 tissues	n. 纸巾
 tit	n. 山雀
 tita	n. (Tita)人名；(葡、罗、塞、意、刚(金)、喀)蒂塔
-titan	n. 泰坦
+titan	n. 巨人
 titania	n. 泰坦妮亚
 titanic	n. 泰坦尼克
 titanium	n. 钛
@@ -174418,7 +174445,7 @@ tolstoy	n. 托尔斯泰
 tolt	abbr. total on-line testing 总联机测试
 tolu	n. 塔鲁香脂
 toluene	n. 甲苯; [化] 甲苯
-tom	n. 汤姆
+tom	n. 雄猫
 toma	n. 生田斗真（日本艺人）
 tomahawk	n. 战斧
 tomas	n. 托马斯
@@ -175682,7 +175709,7 @@ trow	v. 相信, 想
 trowbridge	特罗布里奇[英国英格兰南部城镇](威尔特郡首府)
 trowel	n. 泥铲, 泥刀; vt. 用泥铲涂
 trox	谷象虫
-troy	n. 特洛伊
+troy	n. 金衡制
 troyes	n. 特鲁瓦（法国城市）
 trp	[化] 色氨酸
 trpa	[医][=tryptophan-rich prealbumin]富含色氨酸前白蛋白
@@ -175909,7 +175936,7 @@ tucc	[计] 三角式大学计算中心
 tuch	[人名] 塔奇
 tuck	v. 塞入
 tucked	v. 塞进
-tucker	n. 塔克
+tucker	n. 食物
 tuckett	n. (Tuckett)人名；(英)塔克特
 tucking	v. 塞入
 tucks	v. 塞入
@@ -176129,7 +176156,7 @@ tutt	abbr. tropical upper-tropospherictrouth 热带对流层上部槽
 tutte	n. (Tutte)人名；(德)图特
 tutti	n. 全奏
 tuttle	[计] 托特
-tutu	n. 图图
+tutu	n. 芭蕾舞裙
 tuum	<拉>n.你的
 tuv	n. 德国莱茵（公司名）
 tuvalu	图瓦卢[西太平洋岛国](旧称埃利斯群岛)
@@ -176170,7 +176197,7 @@ tw	abbr. 工具车（Tool Wagon）；双心导线（Twin Wire）；台风警�
 twa	n. 环球航空
 twaddle	n. 废话, 蠢话; vi. 讲废话
 twae	n. & adj.<苏格兰> = twa
-twain	n. 吐温
+twain	n. 二
 twang	n. 拨弦声; n. 鼻音
 twangy	似弦声的
 twas	phr. 那是
@@ -176248,11 +176275,15 @@ twists	n. 扭曲; n. 转折
 twisty	adj. 曲折的
 twit	n. 傻瓜
 twitch	v. 抽搐
+twitched	vt.& vi. （使）抽动, （使）颤动（twitch的过去式与过去分词形式）
 twitcher	n. 观察研究稀有鸟类的人
+twitches	n. （使）抽动, （使）颤动, （使）抽搐( twitch的名词复数 )
 twitching	v. 抽搐
 twitchy	adj. 紧张的
 twitter	n. 推特
+twittered	n. 微博客, 鸟叫声; vt. 吱吱叫；嘁嘁喳喳地讲
 twittering	n. 呢喃
+twitters	n. （鸟）叽叽喳喳的叫声( twitter的名词复数 ); 格格的笑声; 一个网站名称
 twm	abbr. traveling-wave maser 行波微波激射器
 two	num. 二; num. 两个
 two-edged	a. 双刃的
@@ -177675,8 +177706,8 @@ unio	n. 珠蚌属动物
 union	n. 工会; n. 联盟
 unionised	a. <主英> = unionized
 unionism	n. 工会主义
-unionist	n. 工会主义者
-unionists	n. 工会主义者
+unionist	n. 工会会员
+unionists	n. 工会会员
 unionization	n. 工会化
 unionize	vi.vt. (使)成立工会, (使)加入工会
 unionized	adj. 工会化的
@@ -180483,7 +180514,7 @@ vyos	n. VyOS
 vyse	[人名] 维斯
 vz	abbr. virtual zero 虚零
 vzv	abbr. 水痘带状疱疹病毒（varicella zoster virus）
-w	n. 西
+w	n. W
 w-b	abbr. Wilkes-Barre, Pennsylvania 宾夕法尼亚州维尔克斯-巴雷
 w-l	abbr. wins-losses 胜-负
 w-s	[医][=watt-seconds]瓦秒（焦耳-热量单位）
@@ -181355,7 +181386,7 @@ wells	n. 井
 wellspring	n. 水源, 泉源
 welly	n. 长筒雨靴；长筒胶靴
 wels	n. [鱼]六须鲇(产于中欧和东欧的淡水鱼,重者可达180克)
-welsh	adj. 威尔士的
+welsh	v. 赖账
 welshman	n. 威尔士人
 welt	n. 鞭痕
 weltanschauung	n. 世界观, 人生观
@@ -181539,7 +181570,7 @@ wheelbase	n. 轴距
 wheelchair	n. 轮椅
 wheelchairs	n. 轮椅
 wheeled	adj. 有轮的
-wheeler	n. 惠勒
+wheeler	n. 车轮制造者
 wheelhouse	n. 驾驶室
 wheelie	n. 翘头
 wheeling	n. 旋转
@@ -181647,7 +181678,7 @@ whispery	a. 轻声的
 whist	interj. 嘘, 肃静; a. 无声的, 安静的; n. 惠斯特牌戏
 whistle	n. 哨子; n. 口哨
 whistled	v. 吹口哨
-whistler	n. 惠斯勒
+whistler	n. 吹口哨的人
 whistles	n. 口哨
 whistling	n. 吹口哨
 whiston	n. (Whiston)人名；(英)惠斯顿
@@ -182889,7 +182920,6 @@ xact	abbr. exact(ly) 精确的（地），准确的（地）（代号）; X 
 xade	[地名] [博茨瓦纳] 达代
 xan	n. 黄嘌呤（等于xanthine）
 xanadu	n. 仙境
-xanax	n. 阿普唑仑（药名）；赞安诺；相呐斯（镇静剂）；性药名
 xanthe	n. 赞茜(f.)
 xargs	n. xargs命令
 xarm	横臂
