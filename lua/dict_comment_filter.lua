@@ -12,11 +12,13 @@
 
 local M = {}
 
--- 全局单例缓存：避免每次切换应用/新建 Session 时重复解析大词典导致卡顿
+-- 全局单例按需缓存：仅在实际启用并首次查询对应语言时加载，避免启动/部署时一次性加载全部 ~27.5 MB 词典
 local global_ecdict = nil
 local global_cedict = nil
 local global_jdict = nil
-local is_dict_loaded = false
+local tried_ecdict = false
+local tried_cedict = false
+local tried_jdict = false
 
 local function load_opencc_dict(name)
     local ok, obj = pcall(Opencc, name)
@@ -26,12 +28,28 @@ local function load_opencc_dict(name)
     return nil
 end
 
-local function init_global_dicts()
-    if is_dict_loaded then return end
-    is_dict_loaded = true
-    global_ecdict = load_opencc_dict("ecdict.json")
-    global_cedict = load_opencc_dict("cedict.json")
-    global_jdict = load_opencc_dict("jdict.json")
+local function get_ecdict()
+    if not tried_ecdict then
+        tried_ecdict = true
+        global_ecdict = load_opencc_dict("ecdict.json")
+    end
+    return global_ecdict
+end
+
+local function get_cedict()
+    if not tried_cedict then
+        tried_cedict = true
+        global_cedict = load_opencc_dict("cedict.json")
+    end
+    return global_cedict
+end
+
+local function get_jdict()
+    if not tried_jdict then
+        tried_jdict = true
+        global_jdict = load_opencc_dict("jdict.json")
+    end
+    return global_jdict
 end
 
 local function is_english(s)
@@ -144,12 +162,6 @@ function M.init(env)
     -- 释义前缀/后缀
     env.comment_prefix = config:get_string(ns .. "/comment_prefix") or " "
     env.comment_suffix = config:get_string(ns .. "/comment_suffix") or ""
-
-    -- 确保全局单例字典已加载（仅在进程初次调用时加载一次）
-    init_global_dicts()
-    env.ecdict = global_ecdict
-    env.cedict = global_cedict
-    env.jdict = global_jdict
 end
 
 function M.func(input, env)
@@ -171,19 +183,28 @@ function M.func(input, env)
         local raw_def = nil
         local is_e2c = false
 
-        if env.enable_e2c and env.ecdict and is_english(text) then
-            -- 英译中：优先转为小写查询，若未命中则查原词
-            local lower_text = text:lower():gsub("^%s+", ""):gsub("%s+$", "")
-            raw_def = lookup(env.ecdict, lower_text) or lookup(env.ecdict, text)
-            is_e2c = true
+        if env.enable_e2c and is_english(text) then
+            local ecdict = get_ecdict()
+            if ecdict then
+                -- 英译中：优先转为小写查询，若未命中则查原词
+                local lower_text = text:lower():gsub("^%s+", ""):gsub("%s+$", "")
+                raw_def = lookup(ecdict, lower_text) or lookup(ecdict, text)
+                is_e2c = true
+            end
         elseif is_chinese(text) then
             local clean_text = text:gsub("^%s+", ""):gsub("%s+$", "")
-            if use_japanese and env.enable_c2j and env.jdict then
+            if use_japanese and env.enable_c2j then
                 -- 中译日（保留 n. 山|やま 格式）
-                raw_def = lookup(env.jdict, clean_text)
-            elseif env.enable_c2e and env.cedict then
+                local jdict = get_jdict()
+                if jdict then
+                    raw_def = lookup(jdict, clean_text)
+                end
+            elseif env.enable_c2e then
                 -- 中译英
-                raw_def = lookup(env.cedict, clean_text)
+                local cedict = get_cedict()
+                if cedict then
+                    raw_def = lookup(cedict, clean_text)
+                end
             end
             is_e2c = false
         end
