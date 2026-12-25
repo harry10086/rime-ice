@@ -39,6 +39,9 @@ switches:
   - name: dict_comment        # 词典释义开关
     states: [ 译关, 译开 ]
     reset: 1
+  - name: dict_lang           # 词典目标语言开关（中译英 / 中译日）
+    states: [ 英译, 日译 ]
+    reset: 1
 
 
 # 输入引擎
@@ -171,9 +174,10 @@ pin_cand_filter:
   - hm	后面   # 置顶一个来覆盖 custom_phrase.txt 噷(hm)
 
 
-# Lua 配置: 中英双向词典释义
+# Lua 配置: 中英日词典释义
 dict_comment_filter:
   enable_chinese_to_english: true   # 是否开启中译英释义（基于 CC-CEDICT）
+  enable_chinese_to_japanese: true  # 是否开启中译日释义（基于青简日语释义表）
   enable_english_to_chinese: true   # 是否开启英译中释义（基于 ECDICT）
   max_defs: 2                       # 释义显示项数（按项截断，超出显示省略号“…”）
   max_length: 45                    # 释义最大字符数安全兜底
@@ -318,6 +322,7 @@ key_binder:
   search: "`"             # 辅码引导符，要添加到 speller/alphabet
   bindings:
     - { when: always, accept: "Control+Shift+E", toggle: dict_comment }  # 快捷键开关词典释义
+    - { when: always, accept: "Control+Shift+J", toggle: dict_lang }     # 快捷键切换中译英/中译日
     - { when: has_menu, accept: comma, send: Page_Up }                   # 逗号上一页
     - { when: has_menu, accept: period, send: Page_Down }                 # 句号下一页
     - { when: has_menu, accept: minus, send: Page_Up }                    # 减号上一页

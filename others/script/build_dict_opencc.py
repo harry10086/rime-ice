@@ -23,6 +23,7 @@ OPENCC_DIR = os.path.join(ROOT_DIR, "opencc")
 
 QINGJIAN_ZH_TSV = os.path.join(ROOT_DIR, "others", "qingjian_glossary_zh.tsv")
 QINGJIAN_EN_TSV = os.path.join(ROOT_DIR, "others", "qingjian_glossary_en.tsv")
+QINGJIAN_JA_TSV = os.path.join(ROOT_DIR, "others", "qingjian_glossary_ja.tsv")
 ECDICT_CSV = os.path.join(ROOT_DIR, "ecdict.csv")
 CEDICT_TXT = os.path.join(ROOT_DIR, "cedict_1_0_ts_utf-8_mdbg.txt")
 
@@ -398,6 +399,93 @@ def build_cedict(opencc_tool: str):
     )
 
 
+def build_jdict(opencc_tool: str):
+    print("Building JDICT (Chinese to Japanese Dictionary)...")
+    entries = {}
+
+    if os.path.exists(QINGJIAN_JA_TSV):
+        print(f"Loading primary lexicon from {QINGJIAN_JA_TSV}...")
+        qj_count = 0
+        with open(QINGJIAN_JA_TSV, "r", encoding="utf-8") as f:
+            for line in f:
+                if line.startswith("#") or not line.strip():
+                    continue
+                parts = line.rstrip("\r\n").split("\t")
+                if len(parts) < 2:
+                    continue
+                word = parts[0].strip()
+                if not word:
+                    continue
+                senses = format_senses(parts[1:])
+                if senses:
+                    entries[word] = senses
+                    qj_count += 1
+        print(f"Loaded {qj_count} high-quality entries from Qingjian glossary-ja.")
+    else:
+        print(f"Warning: {QINGJIAN_JA_TSV} not found, skipping jdict build.")
+        return
+
+    output_txt = os.path.join(OPENCC_DIR, "jdict.txt")
+    with open(output_txt, "w", encoding="utf-8", newline="\n") as f:
+        for word in sorted(entries.keys()):
+            f.write(f"{word}\t{entries[word]}\n")
+
+    output_ocd2 = os.path.join(OPENCC_DIR, "jdict.ocd2")
+    dict_type = "text"
+    dict_file = "jdict.txt"
+
+    if opencc_tool:
+        print("Compiling jdict.ocd2 binary dictionary...")
+        try:
+            subprocess.run(
+                [
+                    opencc_tool,
+                    "-i",
+                    output_txt,
+                    "-o",
+                    output_ocd2,
+                    "-f",
+                    "text",
+                    "-t",
+                    "ocd2",
+                ],
+                check=True,
+            )
+            dict_type = "ocd2"
+            dict_file = "jdict.ocd2"
+            print(f"Binary compiled: {output_ocd2}")
+        except Exception as e:
+            print(f"Failed to compile ocd2: {e}")
+
+    output_json = os.path.join(OPENCC_DIR, "jdict.json")
+    config = {
+        "name": "Chinese to Japanese Dictionary",
+        "segmentation": {
+            "type": "mmseg",
+            "dict": {
+                "type": dict_type,
+                "file": dict_file,
+            },
+        },
+        "conversion_chain": [{
+            "dict": {
+                "type": dict_type,
+                "file": dict_file,
+            }
+        }],
+    }
+    with open(output_json, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(config, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    size_mb = os.path.getsize(
+        output_ocd2 if dict_type == "ocd2" else output_txt
+    ) / (1024 * 1024)
+    print(
+        f"JDICT generated: {len(entries)} entries -> {dict_file} ({size_mb:.2f} MB)"
+    )
+
+
 def main():
     os.makedirs(OPENCC_DIR, exist_ok=True)
     opencc_tool = find_opencc_dict_tool()
@@ -406,6 +494,7 @@ def main():
     )
     build_ecdict(opencc_tool)
     build_cedict(opencc_tool)
+    build_jdict(opencc_tool)
     print("Done! Binary OpenCC dictionaries generated successfully.")
 
 

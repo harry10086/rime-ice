@@ -15,6 +15,7 @@ local M = {}
 -- 全局单例缓存：避免每次切换应用/新建 Session 时重复解析大词典导致卡顿
 local global_ecdict = nil
 local global_cedict = nil
+local global_jdict = nil
 local is_dict_loaded = false
 
 local function load_opencc_dict(name)
@@ -30,6 +31,7 @@ local function init_global_dicts()
     is_dict_loaded = true
     global_ecdict = load_opencc_dict("ecdict.json")
     global_cedict = load_opencc_dict("cedict.json")
+    global_jdict = load_opencc_dict("jdict.json")
 end
 
 local function is_english(s)
@@ -128,6 +130,9 @@ function M.init(env)
     env.enable_c2e = config:get_bool(ns .. "/enable_chinese_to_english")
     if env.enable_c2e == nil then env.enable_c2e = true end
 
+    env.enable_c2j = config:get_bool(ns .. "/enable_chinese_to_japanese")
+    if env.enable_c2j == nil then env.enable_c2j = true end
+
     env.enable_e2c = config:get_bool(ns .. "/enable_english_to_chinese")
     if env.enable_e2c == nil then env.enable_e2c = true end
 
@@ -144,6 +149,7 @@ function M.init(env)
     init_global_dicts()
     env.ecdict = global_ecdict
     env.cedict = global_cedict
+    env.jdict = global_jdict
 end
 
 function M.func(input, env)
@@ -157,6 +163,9 @@ function M.func(input, env)
         return
     end
 
+    -- 目标语言开关：dict_lang 为 true 时中文显示日语释义，为 false 时显示英语释义
+    local use_japanese = context:get_option("dict_lang")
+
     for cand in input:iter() do
         local text = cand.text
         local raw_def = nil
@@ -167,10 +176,15 @@ function M.func(input, env)
             local lower_text = text:lower():gsub("^%s+", ""):gsub("%s+$", "")
             raw_def = lookup(env.ecdict, lower_text) or lookup(env.ecdict, text)
             is_e2c = true
-        elseif env.enable_c2e and env.cedict and is_chinese(text) then
-            -- 中译英
+        elseif is_chinese(text) then
             local clean_text = text:gsub("^%s+", ""):gsub("%s+$", "")
-            raw_def = lookup(env.cedict, clean_text)
+            if use_japanese and env.enable_c2j and env.jdict then
+                -- 中译日（保留 n. 山|やま 格式）
+                raw_def = lookup(env.jdict, clean_text)
+            elseif env.enable_c2e and env.cedict then
+                -- 中译英
+                raw_def = lookup(env.cedict, clean_text)
+            end
             is_e2c = false
         end
 

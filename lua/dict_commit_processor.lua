@@ -24,6 +24,7 @@ local M = {}
 
 local global_ecdict = nil
 local global_cedict = nil
+local global_jdict = nil
 
 local function load_opencc_dict(name)
     local ok, obj = pcall(Opencc, name)
@@ -36,6 +37,7 @@ end
 local function init_dicts()
     if not global_ecdict then global_ecdict = load_opencc_dict("ecdict.json") end
     if not global_cedict then global_cedict = load_opencc_dict("cedict.json") end
+    if not global_jdict then global_jdict = load_opencc_dict("jdict.json") end
 end
 
 local function is_english(s)
@@ -94,9 +96,13 @@ function M.func(key, env)
                 if is_english(text) and global_ecdict then
                     local lower = text:lower():gsub("^%s+", ""):gsub("%s+$", "")
                     full_def = lookup(global_ecdict, lower) or lookup(global_ecdict, text)
-                elseif global_cedict then
+                else
                     local clean = text:gsub("^%s+", ""):gsub("%s+$", "")
-                    full_def = lookup(global_cedict, clean)
+                    if context:get_option("dict_lang") and global_jdict then
+                        full_def = lookup(global_jdict, clean)
+                    elseif global_cedict then
+                        full_def = lookup(global_cedict, clean)
+                    end
                 end
 
                 if full_def and full_def ~= "" then
